@@ -188,6 +188,8 @@ A Good.
 
   Wins via character ability trump regular win conditions,
   so the Fearmonger win trumps the evil team's regular win condition of only two players left alive.
+  Likewise,
+  if the Alchemist with the Goblin ability is executed in final three while claiming Goblin, good wins.
 
 Q Does the Vizier jinx with the Fearmonger mean that should the Alchemist have one of those abilities that 
   they should be woken with their Minion counterpart to learn each other and to share the Fearmonger choices?
@@ -292,11 +294,12 @@ A Yes, but the ST is allowed to have an in play Minion ability.
   Likewise, the choice of a mid game Alchemist is unaffected by what Minion ability the ST gained from the Plague Doctor.
 D Previously, the ST and the Alchemist had to have an out of play Minion ability if there was one.
 
-Q How can the Alchemist with either the Psychopath or Vizier ability be prompted to change their choice without confirming them?
-A There is no perfect solution.
-  One workaround is to for the ST to say that "there is no effect".
-  Another workaround is for the ST to also prompt the Psychopath and the Vizier to change their choices,
-  but they can always tell the ST to do one and let their choices through ...
+Q The Alchemist with a public ability is prompted to change their choice.
+  Are they just automatically confirmed?
+A No.
+
+  The ST is also allowed to prompt a Minion with a public ability (Psychopath / Vizier) to pick again,
+  meaning that prompting a player does not automatically confirm them as the Alchemist.
 
 Q Can the Alchemist have the Recluse ability?
 A No, the Recluse is not a Minion.
@@ -1108,7 +1111,7 @@ A If the ST is okay with it, otherwise the ST can just refuse to answer.
 
   As an example of a multipart question:
   # at least one of my neighbours is evil AND
-  # <player> was poisoned N1
+  # <player> was poisoned N1.
 
   where the Artist receives a 'yes' only if the answer to both parts is a 'yes'.
 
@@ -1321,7 +1324,8 @@ A Much like the nomination of a player.
   and in order for the ST to be executed, a majority of living players must vote for it.
   Dead players can only vote if they have a dead vote.
 
-  The ST, if they want one, gets a defence, which could be as humorous or serious as they want, or they might just claim that the nominating player is evil.
+  The ST, if they want one, gets a defence, which could be as humorous or serious as they want,
+  or they might just claim that the nominating player is evil.
   Simply saying "go ahead, lose the game" is also an option.
 
 Q If the Atheist is not on the script, can the Storyteller be executed?
@@ -1331,7 +1335,9 @@ A No.
 
 Q At what point does the game end in an Atheist game?
 A Win conditions in an Atheist game are either the ST is executed or there are two players left alive.
-  Though technically the ST can break either of those rules to continue the game, they probably should not, unless simulating something like a Mastermind day or the once dead Zombuul.
+  Though technically the ST can break either of those rules to continue the game,
+  they probably should not,
+  unless simulating something like a Mastermind day or the once dead Zombuul.
 
 Q Can <...> be done in an Atheist game?
 A The nature of an Atheist game is that the ST can break any rule.
@@ -1384,6 +1390,14 @@ A Yes.
   * tell the Snake Charmer that they are an evil Demon after they chose a good player;
   * tell a good player they are now a Demon or Minion to simulate the action of the Barber / Pit-Hag / Summoner / ...;
   * tell a player that they are now an evil Minion to simulate the Kazali choosing them ...
+
+Q Does the Atheist permit the ST to place duplicate character tokens in the bag without the use of the Pope?
+A Yes.
+
+  Once the Atheist goes in the bag,
+  the ST is allowed to alter the setup in any way
+  such as modifying the Outsider count or putting in duplicate characters.
+  The only restriction is that no evil characters can be put in the bag.
 
 
 ============
@@ -1507,10 +1521,6 @@ A Yes.
   since their ability to nominate and vote while dead is unaffected by whether they have a vote token or not,
   only by drunkenness or poisoning.
 
-Q The Demon, granted the Golem ability by the Boffin, nominates and kills the Banshee.
-  Does the Banshee activate?
-A Yes.
-
 Q Could the dead and awakened Banshee trigger the Virgin?
 A Yes.
 
@@ -1528,7 +1538,7 @@ A In the night when the Demon kills them.
   The ST does not specify who the Banshee is,
   instead they should just annouce that the Banshee has died,
   or scream if they want to be more thematic.
-  So in the event that there were multiple night deaths it is not immeditately obvious which of last night's kills is the dead Banshee
+  So in the event that there were multiple night deaths it is not immediately obvious which of last night's kills is the dead Banshee
   but their identity will become apparent should they successfully nominate a player.
 
 Q What happens when the dead Banshee who successfully gains their ability becomes drunk or poisoned?
@@ -1649,6 +1659,11 @@ Q Can the former Scarlet Woman who is now the Demon, use the Barber to swap the 
   Can a Legion use the Barber to swap themself with another Legion?
 A No, the Barber's ability explicitly disallows choosing another Demon.
 
+Q If the Barber died today, does the swap happen before the Snake Charmer chooses a player?
+A It should,
+  although some STs will run the Barber at its point in the night order
+  in which case the Snake Charmer will act first.
+
 Q Is the Soldier safe when the Demon uses the Barber swap on them?
 A No.
 
@@ -1657,7 +1672,8 @@ A No.
 Q What happens when the Barber dies but there is no Demon?
 A Nothing.
 
-  This could easily happen in a Summoner game
+  This could easily happen in a Summoner game,
+  where a house rule could be that the Summoner makes the swap,
   and less likely in a game where the Twins are alive and the only Demon changes character type.
 
 Q Does the Barber cause players to swap alignment?
@@ -1697,6 +1713,8 @@ A Any Demon of the STs choice, with a living Demon prioritised over a dead Demon
   When there are multiple living Demons, the ST picks one to make the swap.
   If one of those Demons caused the Barber's death
   then perhaps they should be the one that gets to make the swap.
+  Remember that only one Demon should ever be offered the swap;
+  do not allow every Demon in the game to swap players!
 
 Q The Barber is executed.  That night the starting Fang Gu targets a player, who becomes an Outsider after the Barber swap is run.
   Does the Fang Gu's target die as an Outsider or become a new Fang Gu?
@@ -1707,15 +1725,18 @@ A They die as an Outsider.
   the Demon is immediately offered the swap at the start of the night,
   avoiding this situation completely.
 
-Q Does the Barber's ability trigger as soon as they die?
-A Yes, although some STs run the swap at the Barber's spot in the night order.
+Q If the Barber dies,
+  when does the swap happen?
+A ST decision.
 
-  It is meant to be run as a trigger ability, the trigger being the Barber's death,
-  meaning it should happen straight after the Barber dies during the night,
+  It is the ST's choice how they prefer to run the Barber swap
+  which can be either run as a triggered ability or run at its spot in the night order.
+  If run as a triggered ability,
+  the trigger being the Barber's death,
+  then the swap should happen straight after the Barber dies during the night,
   or at the start of the night if the Barber died during the day.
 
-  It is the ST's choice how they prefer to run the Barber swap,
-  which they should clarify with their players when asked
+  The ST should clarify with their players when asked
   as this might matter if the Demon swaps players in the middle of the night!
 
 Q The Barber dies.  Can the Demon swap the dead Barber to a living player to later kill and trigger another swap?
@@ -2164,6 +2185,16 @@ A No.
   (Balloonist / Baron / Choirboy / Fang Gu / Godfather / Huntsman / Vigormortis / ...)
   happen just once.
 
+Q What is the effect of Barista doubling a "you start knowing" character?
+A They learn info a second time.
+
+  Barista doubling grants a second use of an ability,
+  so a "you start knowing" ability
+  (Bounty Hunter / Chef / Clockmaker / Grandmother / Investigator / Knight / Librarian / Noble / Pixie / Shugenja / Steward / Washerwoman / ...)
+  would gain info for a second time,
+  which can be different to the info learnt the first time around
+  and could happen mid game if they are chosen after N1.
+
 
 =======
 =Baron=
@@ -2260,8 +2291,12 @@ A No.
 ========
 Q The Demon is granted the Barber ability by the Boffin.
   If the Demon dies can they pass the Demonhood to a living Minion?
-A Yes, assuming that the game can continue while the Demon is dead
-  (Evil Twin / Mastermind / Scarlet Woman).
+A Yes.
+
+  Assuming that the game can continue while the Demon is dead
+  (Evil Twin / Mastermind / Scarlet Woman)
+  they can swap themself with a Minion,
+  including the Boffin.
 
 Q Does the Boffin granting the Demon the Bounty Hunter ability turn a Townsfolk evil?
 A Only if the ability was granted as part of setup.
@@ -2311,12 +2346,6 @@ A The Imp dies and:
   * a living good player becomes the Farmer, regardless of whether the Boffin becomes a new Imp;
   * the Boffin, if they have not become the Imp, will grant the new Demon a good character's ability,
   but the Farmer is no longer a valid choice seeing as the Farmer is now in play!
-
-Q If the Demon kills the grandchild with their ability granted by the Boffin does the Grandmother die?
-A Yes.
-
-  Should the Demon kill the grandchild with their good character ability (Golem / Gossip / Lycanthrope / Moonchild / ...)
-  the Grandmother will die
 
 Q Does the Imp, granted the Grandmother's ability by the Boffin,
   killing their grandchild trigger a starpass?
@@ -2633,8 +2662,9 @@ A ST decision.
   thus the Fang Gu is treated as being able to die
   so the jump is allowed.
 
-  The ST is free to run this interaction in whatever way is the most fun and interesting
-  remembering to communicate to their players how they run it.
+  The ST is free to run this interaction in whatever way is the most fun and interesting,
+  perhaps taking into account the current game state such as whether there is currently a living evil Demon,
+  and remembering to communicate to their players how they run it.
 
 Q The Bone Collector chooses the dead Gossip.  What happens?
 A If the Gossip made a true statement yesterday while dead
@@ -2653,9 +2683,6 @@ A Yes.
 Q What effect does bone collecting the Sailor have?
 A Tonight the Sailor picks another player and either the Sailor or their pick is drunk until the following dusk.
   However, no matter who is made drunk the Sailor cannot die because the dead cannot die again.
-
-Q Does the Bone Collector give the Slayer another use of their ability?
-A Yes.
 
 Q Does a bone collected Snake Charmer picking the Demon instantly lose the game for evil?
 A Yes, unless there is a reason for the game to continue:
@@ -2681,6 +2708,13 @@ A Badly.
   It is perhaps best that the Bone Collector is never put in if the Zealot is on the script.
   Should the ST allow the Bone Collector into a Zealot game then it is up to them how to reasonably run it.
 
+Q Does the Zombuul misregister as dead to the Bone Collector?
+A Yes.
+
+  The bone collecting would have no effect,
+  since the Demon is not dead,
+  and the Bone Collector's once per game ability is now used up.
+
 Q Can the Bone Collector ability only be used once or every night?
 A It is a once per game ability.
 
@@ -2697,11 +2731,16 @@ A No.
 Q If the bone collected player swaps character (Engineer / Hatter / Pit-Hag) in the night, are they still bone collected?
 A Yes.
 
+----combine
+Q Does the Bone Collector give the Slayer another use of their ability?
+A Yes.
+
 Q Does the Bone Collector allow characters another use of a single use ability?
 A Yes.
 
   The Bone Collector chooses a dead player who gets to use their ability.
   Any "you start knowing", "on your first day" and once per game abilities can be used again, even if they had already been used, until dusk falls.
+----
 
 Q If a dead player with an on death triggered ability is bone collected, must they be attacked again to use their ability?
 A Yes.
@@ -2729,6 +2768,13 @@ A The ability does not work.
   the bone collection was successful,
   but after the drunkenness or poisoning the Bone Collector ability no longer works
   so their pick no longer has the use of their ability.
+
+Q If the Bone Collector uses their ability and then dies the same night,
+  does the bone collected player still get to use their ability?
+A Only if they act before the Bone Collector's death.
+
+  Night time characters can only be woken if the Bone Collector is still alive
+  while any character that acts during the day will have no opportunity to use their ability.
 
 
 ===========
@@ -2816,11 +2862,13 @@ A No, as Boomdandy deaths are not due to execution.
 
 Q What happens when the Boomdandy holding Lil' Monsta explodes?
 A The game ends, because after killing down to three the Demon is dead. Unless:
-  * the Demon can jump to the Scarlet Woman
-  * the Evil Twin is alive, in which case there can be a final three consisting of the Twins and one non-Demon player
-  * the Mastermind keeps the game going
+  * the Demon can jump to the Scarlet Woman;
+  * the Evil Twin is alive, in which case there can be a final three consisting of the Twins and one non-Demon player;
+  * the Mastermind keeps the game going.
   
-  When killing down to the final three, all deaths are caused by the Demon, so all Demon-death abilities are relevant (Grandmother / Soldier / ...)
+  When killing down to the final three,
+  all deaths are caused by the Demon, so all Demon-death abilities are relevant
+  (Banshee / Grandmother / Soldier / ...).
 
 Q If the Boomdandy explodes in a Lleech game, 
   the host must remain but does the Lleech need to remain alive as well?
@@ -2863,7 +2911,7 @@ A No. Even though there are three players left alive at the end of the day, the 
 Q If the Boomdandy is executed could the Minstrel prevent the explosion?
 A Yes.
 
-  The active Minstrel ability would immeditately trigger, making the Minion drunk.
+  The active Minstrel ability would immediately trigger, making the Minion drunk.
 C https://discord.com/channels/569683781800296501/696695228496871436/1021765071237546005
 
 Q Can the Pacifist block deaths caused by the Boomdandy being executed?
@@ -3128,11 +3176,11 @@ A No.
   so any subsequent revival is immaterial.
 
   For example:
-  * the Bounty Hunter sees a Minion on N1
-  * that Minion is executed on D1
-  * the BH sees a second Minion on N2 and the first Minion is resurrected by the Al-Hadikhia
-  * the first Minion is executed again D2
-  * N3 the BH does not get a new name, as their currently known player is still the second Minion
+  * the Bounty Hunter sees a Minion on N1;
+  * that Minion is executed on D1;
+  * the BH sees a second Minion on N2 and the first Minion is resurrected by the Al-Hadikhia;
+  * the first Minion is executed again D2;
+  * N3 the BH does not get a new name, as their currently known player is still the second Minion.
 
 Q What happens if the Bounty Hunter's target dies and then comes back to life?
 A Nothing.
@@ -3175,10 +3223,11 @@ A Yes.
 =========
 =Butcher=
 =========
-Q If the Good Twin is executed can the Butcher still nominate and execute the Evil Twin to prevent the game from ending?
+Q If the Good Twin is executed,
+  can the Butcher still nominate and execute the Evil Twin to prevent the game from ending?
 A No.
 
-  The game immediately ends when the Good Twin is executed while the Evil Twin is active (alive, sober, healthy and unpreached)
+  The game immediately ends when the Good Twin is executed while the Evil Twin is active (alive, sober, healthy and unpreached).
 
 Q The Butcher and the Mastermind are in play.
   What happens when the Demon is executed?
@@ -3242,6 +3291,20 @@ A No.
   Mechanically there is no way for the ST to not count their vote.
   Besides, a vote from the actual Butler voting without their master would still be counted,
   since not counting it would confirm the Butler which is unfair to evil.
+
+Q The Butler chooses a dead player without a vote token.
+  If their Master has their hand up to vote, can the Butler vote?
+A No.
+
+  Dead players may only raise their hand to vote if they have a vote token;
+  if they raise their hand during a nomination knowing that they have no vote token, they are cheating.
+  If they do anyway,
+  the Butler should not be voting since they know that their master will not be,
+  regardless of whether their master intends to lower their hand
+  before the ST gets to them but has it raised while the ST is at the Butler.
+
+  Remember that the intent of the Butler is that they may only vote with their master
+  and it is only in practice that this becomes they may raise their hand if their master has their hand raised.
 
 
 ============
@@ -3474,16 +3537,14 @@ A Yes.
   to ensure that the Cannibal is informed to prevent accidental cheating,
   whereas there is no worry about cheating after gaining the Mutant ability.
 
-Q Does the Cannibal lunching on the good Ogre gain the Ogre's immunity to drunkenness and poisoning?
-A Yes.
-
 Q If the Cannibal eats the Ogre, how is it run?
 A If the executed Ogre is good, the Cannibal gains the Ogre ability so are woken tonight to pick a player and become the alignment of that player.
   As the Cannibal also has the Ogre's immunity to drunkenness and poisoning,
   any alignment flip cannot be interrupted by another ability attempting to make the Cannibal drunk or poisoned.
   The Cannibal does not learn their alignment, 
   and the next time a player dies to execution,
-  the Cannibal loses the Ogre ability but stays the alignment of the player they chose for the rest of the game.
+  the Cannibal loses the Ogre ability
+  and is likely locked in as the alignment of the player they chose for the rest of the game.
 
   If the executed Ogre is evil, the Cannibal is poisoned, due to the Cannibal's ability, so does not gain the Ogre ability.
   The ST can deceive the Cannibal that they have a working ability and prompt them to pick a player, which will have no effect.
@@ -3849,6 +3910,13 @@ A Yes, they have a sober and healthy instance of the ability.
   * if they are good, the Cannibal has a sober and healthy instance of their ability;
   * if they are evil, the Cannibal is poisoned and the ST will likely deceive them. 
 
+Q Would an instance of the Cannibal entering play mid game gain the ability of the most recent executee?
+A No.
+
+  The Cannibal ability is not retroactive;
+  they had only one chance to gain the ability: the moment that the player was executed.
+  Since the Cannibal did not exist at that moment, the ability cannot be gained.
+
 
 ===========
 =Cerenovus=
@@ -4038,6 +4106,18 @@ A Not necessarily.
   then it could be a break,
   which reiterates the point, that madness is entirely contextual.
 
+Q Does it count as a madness break
+  if the Cerenovus target makes a mistake misunderstanding the character they are being made mad as?
+A Not inherently, but madness is really subjective and context dependent.
+
+  If the ST believes that the player is genuinely trying to be mad
+  then they do not have to punish an accident,
+  but if their slip up includes giving info that resulted from their ability
+  then the ST may feel that the player is not trying hard enough or trying to bypass the madness, warranting execution.
+  What constitutes madness will differ with each group,
+  requiring the ST to know their players
+  with the ST advised to be lenient on newer players.
+
 
 =============
 =Chambermaid=
@@ -4143,7 +4223,7 @@ Q Does the Godfather waking to learn the Outsiders register to the Chambermaid?
 A Yes, even in a zero Outsider game when the Godfather learns a 'no'.
 
 Q Do "start knowing" characters register on their first night to the Chambermaid?
-A Yes, they (Alchemist / Bounty Hunter / Chef / Clockmaker / Grandmother / Investigator / Knight / Librarian / Noble / Pixie / Shugenja / Steward / Washerwoman / ...)
+A Yes, they (Bounty Hunter / Chef / Clockmaker / Grandmother / Investigator / Knight / Librarian / Noble / Pixie / Shugenja / Steward / Washerwoman / ...)
   woke up to their own ability.
 
 Q Does the Lunatic count as waking to its own ability for the Chambermaid?
@@ -4179,11 +4259,15 @@ A Yes, they woke up due to their own ability.
 Q Does the player selected by the Nightwatchman register to the Chambermaid?
 A No, as they are waking to the Nightwatchman ability, not their own.
 
-Q Does a player using an ability granted via the Plague Doctor due to a jinx register as waking to the Chambermaid?
-A Unclear.
+Q Does a player waking to their ability because of a jinx register to the Chambermaid? /
+  Does a player waking to use an ability granted by a jinx register to the Chambermaid?
+A ST decision.
 
   It is debatable whether a player is being woken to their own ability or because of a jinx introduced by the Djinn.
   The ST should make a ruling and communicate this clearly to their group.
+  This covers:
+  * the Minstrel learning a player is Legion;
+  * using an ability granted by the Plague Doctor.
 
 Q Does the Po choosing not to attack register to the Chambermaid?
 A Yes.
@@ -4280,12 +4364,13 @@ A The ST does not wake the Chambermaid.
   This is still the Chambermaid's ability working correctly so does not register to the Mathematician.
 C https://discord.com/channels/569683781800296501/719898820942626817/1457206628666441842
 
-Q If the Chambermaid chooses someone who died that same night, are they told to choose another player?
-A Yes.
+Q If the Chambermaid chooses a dead player, perhaps who died that same night, what happens?
+A The Chambermaid is prompted by the ST rechoose.
 
-  The Chambermaid is prompted by the ST to pick again
-  so they will know that one of their picks died,
-  but since the death is declared in the morning before any players should be talking it does not matter.
+  If there are multiple night deaths and the ST is worried about having to ask multiple times
+  the ST can indicate which players are valid choices.
+  While having to rechoose gives the Chambermaid early information on the night deaths
+  it does not matter since these are declared in the morning before any players should be talking.
 
 Q Does a player waking and choosing not to use their ability register to the Chambermaid?
 A Yes, they still woke to their own ability.
@@ -4313,11 +4398,16 @@ A Only if it is due to that player's own ability.
   they do not register to the Chambermaid.
 
 Q How does the Goon interact with the Chambermaid?
-A If the Goon wakes to learn their alignment changed due to her ability,
-  then this registers to the Chambermaid.
-  If the first player to pick her tonight is the same alignment,
-  then the Goon remains the same alignment so is not woken and nothing registers to the Chambermaid.
-  If the Goon changes alignment through other means than their ability, such as Mezepheles,
+A If the Chambermaid is the first to pick the Goon tonight
+  then the Goon either remains good or wakes to learn that they are now good
+  but the Chambermaid is now drunk so learns an arbitrary number.
+
+  Otherwise:
+  * if the Goon wakes to learn their alignment changed due to her ability,
+  then this registers to the Chambermaid;
+  * if the first player to pick the Goon tonight is the same alignment,
+  then the Goon remains the same alignment so is not woken and nothing registers to the Chambermaid;
+  * if the Goon changes alignment through other means than their ability, such as Mezepheles,
   then this waking does not register to the Chambermaid.
 
 Q Can the Chambermaid ping falsely off of misregistering characters?
@@ -4330,7 +4420,10 @@ A No, they correctly learn that the Spy wakes and the Recluse does not.
   * the Recluse who misregisters as the Demon does not actually wake up to kill and does not incorrectly ping the Chambermaid.
 
 Q Can the drunk or poisoned Chambermaid pick dead players?
-A Technically they can, but since a drunk or poisoned player should be deceived that their ability is functioning normally they should not.
+A No.
+
+  While they technically can the ST should still prompt them to pick again
+  since a drunk or poisoned player should be deceived that their ability is functioning normally.
 
 -----------combine?
 Q Does the Demon who swaps with their Minion after they attack the Barber register as having woken to their ability for the Chambermaid?
@@ -4364,6 +4457,13 @@ A Yes.
   Based on this,
   it seems reasonable that any other player that wakes up after her tonight should register. 
 
+Q Do players waking to learn that they were chosen by another player register to the Chambermaid?
+A No.
+
+  Conversely, the player using the ability that caused the other player to wake
+  (Cerenovus / Harpy / Nightwatchman)
+  does.
+
 
 ======
 =Chef=
@@ -4386,7 +4486,10 @@ A No, that would be an illegal setup.
   then the King is out of play and the Choirboy's [setup ability] has not been satisfied.
   
   To avoid situations where the Demon is sat between a Minion and the King, leaving no valid Marionette, 
-  the ST should use an alternative setup.
+  the ST should use an alternative setup:
+  put no Demon in the bag, decide on the Demon and Marionette after tokens are distributed,
+  and at the start of N1 inform the Demon of their new character and alignment,
+  giving them the character they drew as one of their bluffs.
 
 Q Can the Drunk or the Marionette see the Choirboy token with no King in play?
 A Yes.
@@ -4559,7 +4662,7 @@ A Yes.
   * a Legion registering as a Minion and the Demon simultaneously;
   * the Recluse, who cannot register as a Minion and the Demon simultaneously;
 D Additionally, a previous version of the Summoner jinx with the Clockmaker
-  meant that on N3 if the Summoner, as the only Minion in the game, turned themself into the Demon, the Clockmaker received a N3 "no";
+  meant that on N3 if the Summoner, as the only Minion in the game, turned themself into the Demon, the Clockmaker received a N3 "no".
 
 Q What is the interaction between the Recluse and the Clockmaker?
 A The Recluse can register as a Minion or a Demon to make a smaller Clockmaker number than there should be,
@@ -4850,6 +4953,12 @@ A No, as they are no longer an Outsider.
 Q If the Huntsman-transformed-Damsel is executed, does the Godfather get a kill that night?
 A No, as they are no longer an Outsider.
 
+Q If the Huntsman turns the Damsel N1, do the Minions still learn about the Damsel?
+A Yes.
+
+  The Minions learn about the Damsel as part of the Minion info step so will already have been informed
+  before the Huntsman acts.
+
 Q Can the Damsel be the Marionette if the Huntsman is in play?
 A No, the result would be an illegal setup.
 
@@ -4936,9 +5045,10 @@ A Yes.
 
   Each instance of the Damsel ability that enters play has its own guess, even if a guess was used previously, with or without an instance of the Damsel in play.
 
-Q If a new instance of the Damsel enters play (Barber / Cannibal / Philosopher / ...), can the Minions guess the Damsel again if they previously used their guess?
+Q If a new instance of the Damsel enters play (Barber / Cannibal / Philosopher / ...),
+  can the Minions guess the Damsel again if they previously used their guess?
 A Yes,
-  but as Minions are not reinformed of the Damsel being in play or told that they have may guess again
+  but as Minions are not reinformed of the Damsel being in play or told that they may guess again
   they will likely not realise that they have a fresh guess.
 
 Q What happens if, after the Cannibal eats the Damsel, a Minion guesses the Cannibal as the Damsel?
@@ -4979,8 +5089,11 @@ A The Minions are not reinformed about the Damsel, as it is a once per game anno
 Q Does a Minion babysitting Lil' Monsta, therefore registering as the Demon, still learn if the Damsel is in play?
 A Yes.
 
-Q Can a Minion babysitting Lil' Monsta's guess the Damsel?
+Q Can a Minion babysitting Lil' Monsta guess the Damsel?
 A Yes.
+
+  While the babysitter is regarded as 'the Demon' for abilities that check for such,
+  they still register as a Minion / Townsfolk / Outsider as applicable.
 
 Q Can the Witch who has lost their ability at three players left alive still guess the Damsel?
 A Yes.
@@ -5041,12 +5154,12 @@ A No.
 
   Conversely, a dead Minion is free to guess the living Damsel; although dead they are still a Minion which is the only requirement for triggering the Damsel's loss condition.
 
-Q If the drunk or poisoned Damsel is correctly guessed by a Minion, does their team still lose?
+Q If the drunk or poisoned Damsel is correctly guessed by a Minion, does the Damsel's team still lose?
 A No.
 
   The game continues and the guess is used up,
   similar to how other once per game abilities are spent when used while drunk or poisoned.
-  Additionally, the Damsel's ability has functioned abnormally, registering to the Mathematician
+  Additionally, the Damsel's ability has functioned abnormally, registering to the Mathematician.
 
 Q If the Damsel is N1 drunk / poisoned do Minions still learn that the Damsel is in play?
 A Yes, unless the Damsel is drunk due to the Puzzlemaster's setup ability.
@@ -5308,14 +5421,16 @@ A _The_ Drunk is actually an Outsider, deceived into thinking that they are a To
   However, in a game with a sober, healthy and living Vortox, the drunk or poison status of Townsfolk is irrelevant - their abilities _must_ yield false info,
   including any ability that the player thinks they gained but did not because they were drunk or poisoned at the time (Cannibal / Huntsman / Philosopher / Pixie / ...).
 
-Q Are the characters that the Drunk or the Marionette think they are considered to be in play?
+Q Are the characters that "you think you are" characters see considered to be in play?
 A No.
 
-  The Drunk and the Marionette are not the characters that they saw.
+  The Drunk, the Lunatic and the Marionette are not the characters that they saw.
   Those characters are out of play,
-  so are valid options for:
+  so are potentially valid options for:
   * the Damsel to become, after being successfully guessed by the Huntsman;
   * the Pit-Hag to successfully turn any player into.
+
+  Note that they are still not valid choices for Demon bluffs.
 
 Q What happens if the Drunk is drunk or poisoned?
 A Nothing.
@@ -5481,7 +5596,7 @@ Q Are visits to the Duchess made privately or publicly?
 A Publicly.
 
   While it is not clarified whether visits are made privately or publicly it is strongly implied that they are public:
-  "The players decide amongst themselves which players will be the three players to visit.
+  "The players decide among themselves which players will be the three players to visit.
   If exactly three visitors cannot be decided upon, then the Duchess does not act tonight."
   Who visits the Duchess is decided during the day.
 
@@ -5857,6 +5972,9 @@ A No.
 
   The Twins only change if the _alignment_ of one of them changes.
   It is allowable to have a dead twin.
+  Moreover,
+  it would become impossible for the good team to win
+  as the "if you both live" clause of the Evil Twin's ability would always be in effect.
 
 
 ==========
@@ -6126,21 +6244,6 @@ A The game immediately ends and the Psychopath's team loses.
   not that they die to execution,
   so whether the Psychopath survives or not is immaterial.
 
-Q If the Recluse is Fearmonger executed, who wins?
-A Evil.
-
-  Assuming a good Recluse,
-  the ST can pick a side,
-  However, since Fearmonger wins are rare, it should be an evil win.
-
-Q Can the Spy misregister as good and be Fearmonger executed, resulting in an evil win?
-A Yes but don't.
-
-  The ST can pick which side wins, but it would be harsh on the good team to have the Fearmonger executed Spy misregister, so it would be best to have evil lose.
-
-Q If a player in a Revolutionary pair is Fearmonger executed, could they register falsely?
-A Yes but don't, as this is then the ST picking the winner.
-
 Q If the Fearmonger nominates and gets their target executed but dies before the end of the day
   (Golem / Harpy / Witch / ...),
   does their ability still trigger?
@@ -6165,15 +6268,19 @@ A No.
 
   The Fearmonger is completely neutralised since they cannot nominate in order to satisfy their ability.  This combination of characters is best avoided.
 
-Q Who wins when the good Fearmoner / Alchemist with the Fearmonger ability
-  chooses, nominates and successfully executes the evil Goblin claiming to be the Goblin? /
-  Who wins when the Fearmonger chooses, nominates and successfully executes
-  the good Goblin / Alchemist with the Goblin ability claiming to the Goblin?
-A Good wins.
+Q Who wins when a player with the Fearmonger ability successfully chooses, nominates and executes
+  a player with the Goblin ability who is claiming Goblin?
+A If either of the involved players is good, good wins, otherwise evil wins.
 
-  If both the Goblin's and the Fearmonger's abilities are satisfied
-  causing both a good and evil win,
-  then the result is a good win as a good ability win beats an evil ability win.
+  The Alchemist and character swaps (Barber / Pit-Hag / ...)
+  may introduce good Fearmongers and Goblins to the game,
+  so when both the Fearmonger and Goblin abilities are simultaneously satisfied.
+  the alignment of the involved players determines the outcome:
+  * if both are evil, then evil has satisfied two win conditions for an evil win;
+  * if both are good, then it is the good team that has satisfied two win conditions for a good win;
+  * if one is good and the other is evil then good wins:
+  the tie is resolved in favour of the good team
+  since a good team win via a character ability trumps an evil team win via a character ability.
 
 Q What happens if the Fearmonger chooses the Demon then nominates them and they are executed?
 A Good wins.
@@ -6235,6 +6342,28 @@ A Yes.
 
   Each time the Fearmonger selects a new player different to the previous night it is announced,
   regardless of whether the player has been selected before at any point in the game.
+
+Q How do misregistration abilities affect the Fearmonger and the Mastermind abilities?
+A The recommendation is that the ST not make use of any misregistration
+  to avoid effectively picking the winning team.
+
+  Fearmonger and Mastermind do not play well with misregistration abilities
+  as mechanically the ST can make either team lose
+  should the Recluse, the Spy or a player in a Revolutionary pair be executed on a Mastermind day
+  or be nominated and executed by the Fearmonger.
+  But, as no team would appreciate winning or losing as a result of misregistration it is best not made use of,
+  so any character involved should always register as their actual alignment.
+
+  So, the Fearmonger nominating and executing the good Recluse or a good player in a Revolutionary pair should always result in a good team loss,
+  while the Fearmonger nominating and executing the evil Spy should cause an evil loss.
+
+  Similarly,
+  on a Mastermind day
+  the execution of the good Recluse or a good player in a Revolutionary pair should result in a good team loss
+  while the execution of the evil Spy should result in an evil loss.
+
+  Note that the how to run of the Lycanthrope, who causes one good player, the Faux Paw, to misregister as evil to character abilities,
+  specifies that the misregistration never affects win conditions and the Faux Paw always wins or loses with the good team.
 
 
 ==========
@@ -6724,7 +6853,7 @@ Q What happens when the Godfather is preached on their first night?
 A The Godfather learns that they were preached and does not learn the in play Outsiders
   until the player that preached them dies, swaps to another character or becomes drunk or poisoned.
 
-  Preaching is a different to drunkenness and poisoning;
+  Preaching is different to drunkenness and poisoning;
   if the Godfather were drunk (Courtier / Innkeeper / Sailor / Sweetheart)
   or poisoned (Poisoner / Widow) on their first night,
   then they would still be told a set of Outsiders, which may or may not be correct.
@@ -6734,6 +6863,7 @@ C https://discord.com/channels/569683781800296501/719898820942626817/11810487055
 C https://discord.com/channels/569683781800296501/719898820942626817/743855827718504510
 -- They Do !
 C https://discord.com/channels/569683781800296501/719898820942626817/1283676306969727018
+C https://discord.com/channels/569683781800296501/719898820942626817/1543409838950977576
 
 Q Can the Recluse register as the Spy who registers as an Outsider to the Godfather?
 A No.
@@ -6748,7 +6878,8 @@ Q Can the Recluse misregister to the Godfather?
 A Yes, but don't.
 
   The ST should generally not use Outsiders to hinder evil, at least not during N1,
-  but it is legal to do so.
+  but it is legal to do so
+  and it would probably be more suitable for the Alchemist Godfather to be affected by such.
   The Godfather would then fail to learn the Recluse misregistering as a Demon or a Minion.
   Should the Recluse be the only Outsider in the game then the Godfather would learn a 'no'.
   The Godfather learning the incorrect number of Outsiders
@@ -6947,6 +7078,12 @@ A The player is cheating and should be spoken to.
   and then speaking to the Golem privately or after the game, informing them that his is not allowed;
   * immediately end the game, perhaps in the other team's favour, if the player is experienced enough to know better.
 
+Q What is announced when the Golem nominates a corpse?
+A Nothing special.
+
+  Dead players cannot die so the nomination would be run as if any other character had made it.
+  Additionally, the Golem may no longer nominate this game.
+
 
 ======
 =Goon=
@@ -7141,7 +7278,7 @@ A The Lleech is drunk until dusk and the Goon turns evil, but is still the host 
 Q When deciding who babysits Lil' Monsta, what happens when a Minion points at the Goon?
 A Nothing.
 
-  The Goon is not being chosen with a player's own ability, so the Goon's ability is not triggered.
+  The Goon is being chosen with the Lil' Monsta's ability, not a player's own ability, so the Goon's ability is not triggered.
 
 Q Does the Goon turn evil if the first player to select them tonight is the Faux Paw?
 A Yes, assuming the Lycanthrope is still alive.
@@ -7188,7 +7325,7 @@ A Amusingly, they swap alignments.
   and the Goon flips to the Ogre's previous alignment.
   The Goon learns their new alignment while the Ogre does not.
 
-Q If the Philosopher chooses the Goon ability, and there is an actual Goon in play, what happens?
+Q If the Philosopher chooses to gain the Goon ability, and the Goon is in play, what happens?
 A The Goon makes the Philosopher drunk and becomes / remains the Philosopher's alignment.
 
   The Philosopher chooses a character, not a player, but when choosing the Goon then,
@@ -7551,6 +7688,10 @@ A Yes.
   The 'grandchild' reminder token would be placed on the Spy who will wake up and see this in the Grimoire.
   The Spy would likely appreciate being seen by the Grandmother as any good character.
 
+Q The grandchild dies to a Yaggababble day kill.
+  Does the Grandmother instantly die?
+A Yes.
+
 Q Can the Grandmother learn an Outsider or Townsfolk turned evil as their grandchild? /
   Can a drunk or poisoned Grandmother learn an evil player as their grandchild on their first night?
 A No.
@@ -7605,8 +7746,9 @@ Q The Demon kills the grandchild.
   At what point does the Grandmother die?
 A Directly after the grandchild dies.
 
-  This timing matters when the Grandmother is being protected (Innkeeper / Tea Lady / ...) 
-  or made drunk (Philosopher)
+  This timing matters when the Grandmother is directly being protected
+  (Innkeeper / Tea Lady / ...)
+  or made drunk (Philosopher / Sailor)
   by their grandchild:
   as soon as the grandchild dies,
   the protection/drunkenness immediately ends and the Grandmother dies to her own ability.
@@ -7761,6 +7903,12 @@ A The Harlot is still prompted to choose a player but that player is not woken.
 =======
 =Harpy=
 =======
+Q The Harpy makes a player mad that the Gnome's Amigo is evil.
+  Is it breaking madness for that player to claim that the Gnome is good?
+A Yes.
+
+  By claiming that the Gnome is good they are essentially claiming that the Amigo is too.
+
 Q The Klutz is made mad by the Harpy that their neighbour is evil.
   If the Klutz dies and picks their neighbour, have they broken madness?
 A ST decision.
@@ -7811,7 +7959,12 @@ A Yes, as long as they try to convince everyone that player B is evil.
 Q The Harpy chooses a first player to be mad that a second player is evil.
   If the first player dies for not fulfilling the madness,
   could the second player die at a later point on the same day?
-A Yes, if the first player is still not fulfilling madness and the Harpy is still alive
+A Yes, if the first player is still not fulfilling madness and the Harpy is still alive.
+
+Q Can the Harpy pick the same player twice?
+A No.
+
+  The Harpy ability states that they pick _two_ players and that would be picking only one player.
 
 
 ========
@@ -8128,6 +8281,13 @@ A When there are conflicts in Outsider abilities for the Hermit, the ST chooses 
 Q How would the Hermit with the Drunk and the Lunatic abilities be run?
 A When there are conflicts in Outsider abilities for the Hermit, the ST chooses how to resolve them.
 
+  One solution is for the Hermit to see a Townsfolk token.
+  They would still be learnt as the Lunatic by the Demon,
+  potentially as one of two Lunatics if the Lunatic is also in play.
+  Any picks they makes as the Townsfolk character they think they are
+  are passed on to the Demon,
+  including any picks made N1.
+
 Q The Hermit has the Drunk and the Ogre abilities.
   If they are shown the Village Idiot token,
   can their N1 pick as the Village Idiot count as their Ogre pick to avoid them learning their true character?
@@ -8157,7 +8317,8 @@ A The Lunatic.
   Abilities are self referential: the "you" refers to the ability itself, not to the character of the player with the ability,
   so any player with the Lunatic ability is learnt as the Lunatic.
   If the Lunatic is also in play then the Demon would learn two players as Lunatics,
-  so might suspect that one of them is the Hermit.
+  so might suspect that one of them is the Hermit,
+  and, if applicable, would learn all the picks that both of them made but not know who picked whom.
 
 Q If the script contains the Hermit, the Lunatic and the Puzzlemaster,
   how should the ST reply when the Demon makes a Puzzlemaster guess?
@@ -8504,7 +8665,12 @@ A Yes, a preached Minion is still a Minion and can be investigated.
 Q Can the Investigator see the Recluse as a certain Minion?
 A Yes, and this is a common occurrence.
 
-  The ST is free to show the Investigator any Minion from the script and then point to the Recluse and any other player.
+  The ST is free to show the Investigator any Minion from the script,
+  regardless of whether that Minion is in play or not,
+  and then point to the Recluse and any other player.
+  The alignment and character of the second shown player is immaterial,
+  so a creative ST could attempt to use the Recluse in the Investigator's info as cover for an evil player
+  or to make a powerful good player look shady.
 
 Q Can the Investigator learn a 'no' if the Spy misregisters in a single Minion game?
 A Yes.
@@ -8610,12 +8776,21 @@ A Yes, although arguably a bad idea.
   The ST should probably not give the Recluse this much confirmation,
   but if the Recluse was part of a more complicated set of juggles then misregistration could obfuscate the other juggles. 
 
-Q When does a mid game created Juggler (Barber / Cacklejack / Cannibal / Huntsman / Philosopher / Pit-Hag / Pixie / ...) have to juggle?
+Q When does a mid game created Juggler have to juggle?
 A It is the first day with the Juggler ability that a player can juggle.
-  So they would juggle the day after they become the Juggler and learn their info the following night.
 
-  If the Juggler dies today, but not as a result of an execution, that would count as the Pixie Juggler's first day.
+  Any player gaining the ability at night
+  (Barber / Cacklejack / Huntsman / Philosopher / Pit-Hag / ...)
+  would have to juggle the day after so that they can learn their info the following night.
+
   If the Juggler is executed, the Cannibal and the Pixie Juggler would have to juggle tomorrow.
+  However, if the Juggler dies today but not as a result of an execution
+  (Boomdandy / Psychopath / Witch / Yaggababble)
+  then the Pixie who saw Juggler and was sufficiently mad as such,
+  presumably by having juggled at some point,
+  would immediately gain the ability:
+  today would count as their first day
+  so as long as they juggle at some point today they will get their info tonight.
 
 Q Can the Juggler juggle a player as the same character multiple times?
 A No.
@@ -8863,6 +9038,15 @@ A Yes, it is likely a continuous evil knows ability.
   The description is unclear and it can be argued that it only happens N1
   but running that it is constantly informing evil players seems to be more RAF.
 
+Q Do Minions created by the Kazali or the Lord of Typhon act N1?
+A Yes.
+
+  The Kazali's [You choose which players are which Minions] setup ability
+  and the ST's changing of the Lord of Typhon's neighbours into Minions happens before N1 even begins,
+  so Minions who act N1
+  (Boffin / Cerenovus / Devil's Advocate / Evil Twin / Fearmonger / Godfather / Harpy / Mezepheles / Organ Grinder / Poisoner / Spy / Widow / Witch / Wizard / Wraith)
+  still use their ability as they would in any other game.
+
 
 ======
 =King=
@@ -8999,12 +9183,22 @@ A Either.
 Q Would the lying ST be forced to give true info to the player with a Barista 1?
 A Seems reasonable.
 
-  Lorics can be run any way that the ST chooses to.
+  Lorics can be run in any way that the STs choose to.
 
 Q Can the lying ST lie to the Beggar in a Knaves game?
 A RAW, yes.
 
   It might not be the best interaction ...
+
+Q How does the Cerenovus work in a Knaves game? /
+  How does the Harpy work in a Knaves game?
+A Unless they choose themself, there is no impact.
+
+  The lying ST can only lie to a player about info received from their _own_ ability,
+  so only if the Minion is choosing themself and they have selected the lying ST
+  would they be lied to about what to be mad about.
+  If the Minion does not select themself
+  then their target will correctly learn what to be mad about, regardless of which ST is chosen.
 
 Q How does the Dreamer work in a Knaves game?
 A The truthful ST tells the Dreamer regular Dreamer info,
@@ -9029,9 +9223,6 @@ A In exactly the same way as a non-Knaves game.
   since this info is also generated as part of the Lunatic's ability
   and players can only be lied about info generated by their own ability.
 
-Q Does the Marionette count as drunk or poisoned for the Knaves?
-A Yes.
-
 Q Does the Demon correctly learn the King, the Lunatic and the Marionette in a Knaves game?
 A Yes.
 
@@ -9040,10 +9231,10 @@ A Yes.
   so the Knaves have no impact.
 
 Q The Marionette thinks they have an info ability.
-  Are they affected by the Knaves?
+  Does it matter which ST they choose?
 A No.
 
-  The Marionette's info is arbitrary so it does not matter which ST they pick.
+  The Marionette's info is arbitrary so regardless of the chosen ST they can be told the the truth or lied to.
 
 Q How does the Nightwatchman work in a Knaves game?
 A The lying ST can only lie to a player about info received from their _own_ ability,
@@ -9070,8 +9261,9 @@ Q How does the Spy work in a Knaves game? /
   Can the Spy see a false Grimoire if they pick the lying ST in a Knaves game?
 A STs' decision.
 
-  Whether the Spy is gaining info and the choice of ST matters
-  or just looking inside a box and so is immune is up to the STs.
+  Whether the Spy is gaining info from their ability, so the choice of ST matters,
+  or their ability is to look inside a box and so is immune,
+  is for the STs to decide.
   If it is ruled that there is an impact then
   the Spy picking the lying ST can be shown an incorrect Grimoire:
   one that is totally incorrect will likely be too obvious
@@ -9079,7 +9271,8 @@ A STs' decision.
 
   Alternatively,
   and possibly depending on what the STs feel is best for the player and the group,
-  the effect of the Knaves can simply be ignored where the Spy is concerned.
+  the effect of the Knaves can simply be ignored where the Spy is concerned,
+  a position further supported when taking into account that the intent of the Knaves is to not hurt the evil team.
 
 Q Can the Knaves give out fake announcements?
 A No.
@@ -9517,6 +9710,11 @@ A Executions of good players no longer register,
   The extra day notifications by some STs are not necessary,
   they are just for the players to remember the day count.
 
+  In practice,
+  while the Leviathan is alive, sober and healthy and a good player is executed
+  the ST places the 'good player executed' reminder token next to the Demon
+  but if the reminder token is already down then evil wins.
+
 Q What happens when players are executed but do not die in a Leviathan game?
 A As long as the player is good, their execution counts towards the win condition of two executed good players.
   It does not matter if they do not die because of protection or already being dead.
@@ -9867,9 +10065,6 @@ Q Can the Psychopath holding Lil' Monsta kill the Soldier?
 --BEST_GUESS
 A The consensus is no.
 
-Q Does the Grandmother die if their grandchild dies in the day to the Psychopath babysitting Lil' Monsta?
-A Yes.
-
 Q Who does the Puzzlemaster learn when they make a correct guess in a Lil' Monsta game?
 A The current babysitter.
 
@@ -9936,7 +10131,7 @@ A The consensus is no.
   The Spy could misregister as an Outsider or a Townsfolk but,
   as would be the case with an Outsider or Townsfolk babysitter,
   they would also simultaneously register as 'the Demon',
-  so any abilities that ask "is this the Demon?" should still yield a yes.
+  so any abilities that check if a player is the Demon (Fortune Teller / Knight / ...) should still yield correct information.
 
   If the Spy babysitter were allowed to be unfindable then it would be pretty rough on the good team.
 
@@ -9962,13 +10157,23 @@ A Yes.
   While the babysitter registers as the Demon, they are still their character type,
   so a Townsfolk is still able to trigger the Virgin.
 
+---------------combine
 Q If the Vizier holds Lil' Monsta, can the good team even win?
 A Yes, since the jinx between the Vizier and Lil' Monsta means that the Vizier will die if they are executed while babysitting.
 
   The Vizier's ability means that they cannot die during the day
   so the jinx allows the good team a route to victory.
   Note that it is only an execution that will kill the Vizier;
-  they are still immune to all other means of causing death (Slayer / Witch / ...).
+  they are still immune to all day kills
+  (Gangster / Gnome / Gunslinger / Psychopath / Slayer / Witch / Yaggababble / ...).
+
+Q Can the Vizier die to a day time killing ability?
+A No.
+
+  The sober and healthy Vizier's ability means that they cannot die during the day
+  so survive execution and are immune to all day kills
+  (Gangster / Gnome / Gunslinger / Psychopath / Slayer / Witch / Yaggababble / ...).
+---
 
 Q Minions choose the Demon in Lil' Monsta but who chooses the kill?
 A The ST.
@@ -9978,9 +10183,12 @@ Q Can any player babysit Lil' Monsta? /
   Can non-Minions babysit Lil' Monsta?
 A Yes.
 
-  The Lil' Monsta can be given to any player,
-  as long as the majority of the Minions agree.
-  The player is then informed that they are babysitting,
+  All Minions, regardless of living status, health, sobriety and alignment,
+  wake to decide on the babysitter
+  and,
+  as long as the majority of the Minions agree,
+  any player can be given the Lil' Monsta.
+  That player is then informed that they are babysitting,
   with the 'you are' info token followed by the Lil' Monsta character token.
 
   The Minions can give the baby to a good player
@@ -9989,6 +10197,7 @@ A Yes.
   so it is not always a good idea.
   In contrast, evil Outsiders and Townsfolk can make excellent babysitters.
   Giving the Lil' Monsta to a Traveller who leaves will cause the game to end.
+  It is possible for all Minions to be dead and the game to continue if a living player is holding Lil' Monsta.
 
 Q Can the ST sink a kill in a Lil' Monsta game? / In a Lil' Monsta game can there be no deaths at night, perhaps simulating a Mastermind day?
 A Yes.
@@ -10055,16 +10264,17 @@ Q Can a dead player babysit Lil' Monsta?
 A They can, but then Lil' Monsta would instantly die, almost certainly ending the game.
 
 Q How is Lil' Monsta affected by drunkenness and poisoning?
---BEST_GUESS
-A The Lil' Monsta is unaffected, whereas the babysitter is,
+A The Lil' Monsta is never affected whereas the babysitter is
   meaning that Lil' Monsta can still kill and move at night even though their babysitter's ability works abnormally.
 
-  No player is ever Lil' Monsta and abilities that cause drunkenness
+  Lil' Monsta is not a player
+  and abilities that cause drunkenness
   (Courtier / Goon / Innkeeper / Minstrel / Philosopher / Sailor / ...)
   or poisoning
   (Poisoner / Widow / Xaan / ...)
   always target the player,
   even those abilities that target players via their character token.
+  So Lil' Monsta cannot be drunk or poisoned.
 
   Note that some STs will run this interaction differently,
   allowing Lil' Monsta to become drunk or poisoned,
@@ -10090,7 +10300,7 @@ Q Does the player holding Lil' Monsta still register as their character type?
 A Yes.
 
   While the babysitter is regarded as 'the Demon' for abilities that check for such,
-  they are still register as a Minion / Townsfolk / Outsider as applicable.
+  they still register as a Minion / Townsfolk / Outsider as applicable.
 
 Q Is there any point to the Lil' Monsta character token existing?
 A It is shown to the babysitter, of particular importance when they are not a Minion, so that they know that they are babysitting.
@@ -10116,7 +10326,7 @@ Q What happens if the Lleech host is the Heretic?
 A As per the jinx, the Lleech and the Heretic cannot both be in play.
 D The previous version of the jinx was that the Heretic remains poisoned when the Lleech dies so that the good team can win by executing the Heretic.
 
-Q If the Lleech poisons his Marionette/Lunatic on N1, does he still learn that that player is his Marionette/Lunatic?
+Q If the Lleech poisons his Lunatic / Marionette on N1, does he still learn that that player is his Lunatic / Marionette?
 A Yes, he will have already learned that player before he picked his host.
 
 Q Is a final three of the Lleech, the host and the Mastermind unwinnable for good?
@@ -10126,8 +10336,8 @@ A Most likely.
   where both living players are evil
   and whose two votes can put a good player on the block.
   The Demon is unlikely to be nominated, unless:
-  * one of the Lleech and the Mastermind is good
-  * the Banshee has triggered their ability
+  * one of the Lleech and the Mastermind is good;
+  * the Banshee has triggered their ability.
 
 Q Can the Mayor N1 bounce the Lleech to avoid being the host?
 A No, they become the host.  They are therefore poisoned and without an ability, unable to win in final 3 or bounce kills at night.
@@ -10138,12 +10348,18 @@ A Yes.
   The Monk protects against all the harmful effects of the Demon, such as poisoning,
   but being the Lleech host is not considered a harmful effect,
   because when the host dies so does the Demon which benefits the good team.
-  So if picked by the Lleech, the Monk protected player is not poisoned until dawn, but still becomes their host.
+  So if picked by the mid game Lleech,
+  the Monk protected player is not poisoned until dawn,
+  but still becomes their host.
 
-  Additionally the Mathematician is pinged tonight as the "poisoned for the rest of the game" part of the Lleech's ability failed during this night.
+  Additionally the Mathematician is pinged tonight
+  as the "poisoned for the rest of the game" part of the Lleech's ability failed during this night.
 
-Q Does the Lleech host protected by the Monk become healthy? 
-A Yes, for that night, and they remain the host.
+Q What happens when the Lleech's host becomes Monk protected?
+A For that night, the host is safe from the Demon so they are healthy but remain the host
+  and the Demon cannot kill them, which was unlikely in any case.
+
+  At dawn, the protection wears off so the Lleech's poisoning resumes and the Lleech will die if the host dies.
 
 Q If the Monk protects the Lleech, is the Lleech prevented from dying with their host tonight?
 A Yes, but as per the drunk or poisoned Lleech host dying rule the Lleech should probably die despite the protection.
@@ -10522,19 +10738,9 @@ A Yes.
 Q If the Lunatic thinks that they are Legion, could they be told the Damsel is in play?
 A Yes, whether the Damsel is actually in play or not to simulate the existence of one.
 
-Q Does the Demon learn who the Lunatic Lleech chose as their host?
-A The Demon learns who their Lunatic picks on N1 but does not learn what Demon they believe they are,
-  so from the Demon's perspective they could be learning who the Lunatic Pukka picked to poison.
-
-Q The Lleech picks the Lunatic N1.  Does the Lleech learn who the Lunatic picks at night?
+Q The Lleech picks the Lunatic N1.
+  Does the Lleech learn who the Lunatic picks at night?
 A No, the Lunatic is poisoned.
-
-Q If the Lunatic thinks that they are the Lleech, does the Demon learn who they picked N1?
-A Yes.
-
-  The Lunatic ability reads "and who you choose at night", so the Demon learns who they picked. 
-  But the Demon does not learn why they picked,
-  so if the Pukka and the Lleech are on the script, then the Demon would not know which token the Lunatic saw, which might cause issues on N2 when deciding who to kill.
 
 Q Is the Lunatic informed if they turn evil?
 A ST decision.
@@ -10581,7 +10787,7 @@ A RAW, nothing.
 Q If a good player becomes the Lunatic, does the ST tell that player that they are evil?
 A No.
 
-  The Lunatic's ability is "You think you are a Demon".
+  The Lunatic's ability is "you think you are a Demon".
   With the Barber or the Pit-Hag on the script it is very believable for a player to be made into a good Demon,
   and that is all that is required of the Lunatic, to believe they are a Demon of some kind.
 
@@ -10722,7 +10928,6 @@ A They still believe that they are a Demon but the Demon does not learn any pick
   and poisoning (Poisoner / Widow)
   will affect the mechanical part of the Lunatic's ability that causes the Demon to be woken,
   the Lunatic's own deception is unaffected:
-
   # The Lunatic thinks that they are a Demon - unaffected.
   At setup, this deception is caused by them pulling a Demon token from the bag
   while the Lunatic that enters play mid game is shown any Demon token.
@@ -10790,6 +10995,30 @@ A Only if there are no living Demons in the game.
 Q Can the ST place two Demon tokens in the bag then pick which player is the Lunatic?
 A Yes.
 
+Q Does the Demon learn who the Lunatic chooses N1,
+  if the Lunatic believes that they are the Kazali, the Lleech or the Pukka?
+A Yes.
+
+  It is part of the Lunatic's own ability
+  that the Demon is informed of any picks they make.
+  However,
+  the Demon never knows what Demon their Lunatic believes themself to be or why they picked a particular player.
+  So while the Demon will be informed of any N1 picks
+  they will not know the reason for them,
+  not even the Minion type chosen in the case of the Lunatic Kazali,
+  potentially leaving the Demon with a tough choice to make tomorrow.
+
+  For example,
+  if the Lunatic believes that they are the Lleech
+  then they will choose a player to 'host' N1 and the Demon will learn this choice
+  from which they might deduce what has happened.
+  But if the Pukka is also on the script
+  then the Demon will be unsure of whether the Lunatic believes themself to be the Pukka that is poisoing their pick
+  which might cause issues on N2 when the Demon must decide who to kill.
+  Likewise,
+  if the Kazali is on the script and it is a one Minion game
+  the Demon will be unsure of whether the Lunatic believes themself to be the Kazali picking her team.
+
 
 =============
 =Lycanthrope=
@@ -10845,15 +11074,24 @@ A The Faux Paw misregisters as evil to all abilities, including the Cult Leader'
   * the Faux Paw can turn the Cult Leader evil;
   * does not need to join the cult in order to trigger the Cult Leader's win condition.
 
+Q Can the Faux Paw by the Red Herring?
+A No.
+
+  The Red Herring must be assigned to a good player
+  and, although they are good, the Faux Paw misregisters as evil to all character abilities,
+  including the Fortune Teller,
+  so cannot be the Red Herring.
+
 Q What is the Gambler jinx with the Lycanthrope?
 A There no longer is one.
-D Previously there was a jinx when the Lycanthrope, who comes after the Gambler in the night order, used to be able to block _all_ night deaths:
-  If the Gambler gambles someone incorrectly and dies while there is an alive Lycan ability,
-  they are the only player who can die that night, just like if the Lycan chose them.
+D Previously there was a jinx when the Lycanthrope,
+  who comes after the Gambler in the night order, used to be able to block _all_ night deaths:
+  if the Gambler gambles a player incorrectly and dies while there is an alive Lycanthrope ability,
+  they are the only player who can die that night, just like if the Lycanthrope had chosen them.
   
-  * the alignment of the Lycan's pick is irrelevant
-  * no other deaths due to other abilities go through, which includes the Lycan's and the Demon's picks
-  * whether the Lycan is drunk or poisoned is RAW irrelevant
+  * the alignment of the Lycanthrope's pick is irrelevant;
+  * no other deaths due to other abilities go through, which includes the Lycanthrope's and the Demon's picks;
+  * RAW, whether the Lycanthrope is drunk or poisoned is irrelevant.
 
 Q If an Outsider was executed today, does the Lycanthrope successfully killing a good player tonight block the Godfather's kill?
 A No, the Lycanthrope can only ever block the Demon from killing.
@@ -10908,9 +11146,11 @@ A Yes, as the Recluse can register as evil for the Tea Lady and as good for the 
 
 Q The Snake Charmer is the Faux Paw.
   If the Demon is charmed tonight, what happens?
-A The Snake Charmer becomes the evil Demon,
+A RAW, the Snake Charmer becomes the evil Demon,
   the Demon becomes the evil self-poisoning Snake Charmer
   and the Faux Paw would need to be reassigned to a good player.
+
+  It is not a great interaction so, RAI, the former Demon should probably become good.
 
 Q How does the Spirit of Ivory work in a Lycanthrope game? /
   Does the Lycanthrope's Faux Paw count as an extra evil in a Spirit of Ivory game?
@@ -10992,7 +11232,7 @@ A No.
   The Faux Paw just misregisters their alignment, not their character type.
   So the Faux Paw cannot:
   * cause the Flowergirl to receive a 'yes' by misregistering to them as a Demon;
-  * cause the Fortune Teller to receive a 'yes' by misregistering to them as a Demon, unless they are also the Red Herring;
+  * cause the Fortune Teller to receive a 'yes' by misregistering to them as a Demon;
   * be seen as a Minion by the Investigator, but could still be their 'wrong' ping;
   * cause the Town Crier to receive a 'yes' by misregistering to them as a Minion.
 
@@ -11465,15 +11705,15 @@ A The Marionette is not actually a Townsfolk, and so is unaffected by the Vortox
   
 Q How can the Marionette be allocated when after tokens are drawn both of the Demon's neighbours are Minions?
 A Options are:
-    # swap the Demon with one of the Minions,
-    # seat the Marionette next to the Recluse if there is one,
-    # scrap the Marionette from the game and instead change a good player into the remaining Minion, still remembering to respect character type counts,
+    # swap the Demon with one of the Minions;
+    # seat the Marionette next to the Recluse if there is one;
+    # scrap the Marionette from the game and instead change a good player into the remaining Minion, still remembering to respect character type counts;
     # rerack.
 
   One possible way to avoid this scenario:
-  # When preparing the bag the ST places two Minion tokens and no Demon token.
-  # Choose two adjacent players who drew good tokens to be the Demon and the Marionette.
-  # Give the Demon the character that they drew as one of their bluffs, to avoid giving them a free fourth bluff
+  # When preparing the bag the ST places two Minion tokens and no Demon token;
+  # Choose two adjacent players who drew good tokens to be the Demon and the Marionette;
+  # Give the Demon the character that they drew as one of their bluffs, to avoid giving them a free fourth bluff.
   
   Some players dislike this method as it amounts to the ST assigning characters rather than letting the players.
 
@@ -11499,15 +11739,6 @@ A Their true character.
   the Lunatic as the Lunatic
   and the Marionette as the Marionette.
 
-Q Can the Marionette be replaced with an Outsider instead of a Townsfolk?
-A Yes, but an alternate setup is best used
-  to ensure that an Outsider can be made into the Marionette and the setup is legal.
-
-  Once an extra Outsider is placed in the bag,
-  an Outsider neighbouring the Demon must become the Marionette,
-  so that the end result is the correct numbers of each character type.
-  Using an alternate setup ensures that this happens and the final setup is legal.
-
 Q Can the Marionette skip over a Demon's neighbour if they are a Traveller?
 A If the Traveller is there during setup then the Marionette cannot skip over which can potentially lead to illegal setups.
   Having the Traveller travel in just after setup solves this problem, and it is often done this way.
@@ -11525,12 +11756,21 @@ A Yes, but it needs to be mechanically possible on the script.
   For example, if the Bounty Hunter or the Mezepheles are on the script
   then the Marionette can be told that they are evil.
 
-Q Can the Demon be left out of the bag in order to guarantee a certain character is actually the Marionette?
+Q Can the Demon be left out of the bag in order to guarantee a certain character is actually the Marionette? /
+  Can the Demon be left out of the bag in order to guarantee a certain character is not turned into the Marionette?
 A Yes, this is a valid alternative setup.
 
-  The Demon token is replaced with a good character token and the tokens are distributed.
+  If the regular setup procedure is followed
+  then the Demon may end up sat next one of their Minions
+  forcing the ST to make their other neighbour the Marionette leading to an undesirable setup.
+  But this is solved by using an alternate setup
+  where the Demon token is replaced with a good character token and then the tokens are distributed.
   The ST can then choose who becomes the Demon to satisfy their aims for the game.
   To prevent gaining an additional bluff the character that the Demon player saw should be one of the three Demon bluffs.
+
+  Alternatively,
+  if the Recluse is in play,
+  the ST can turn one of the Recluse's neighbours into the Marionette.
 
 Q If an evil player becomes the Marionette, what do they learn?
 A Just that they are now any Outsider or Townsfolk from the script.
@@ -11586,6 +11826,16 @@ A ST decision.
 
   The interaction between thinking abilities and living status is vague.
 
+----combine
+Q Can the Marionette be replaced with an Outsider instead of a Townsfolk?
+A Yes, but an alternate setup is best used
+  to ensure that an Outsider can be made into the Marionette and the setup is legal.
+
+  Once an extra Outsider is placed in the bag,
+  an Outsider neighbouring the Demon must become the Marionette,
+  so that the end result is the correct numbers of each character type.
+  Using an alternate setup ensures that this happens and the final setup is legal.
+
 Q While setting up the bag, can the Marionette's token be replaced by an Outsider token,
   with the intention to replace the Outsider with the Marionette?
 A Yes, but it could lead to an illegal setup.
@@ -11599,6 +11849,7 @@ A Yes, but it could lead to an illegal setup.
   To help prevent an illegal setup,
   the ST could place the Outsider token in the bag but also leave out the Demon's token,
   then depending on how the tokens are distributed assign a valid Demon and Marionette pair.
+----
 
 
 ============
@@ -11663,14 +11914,6 @@ A No.
   can do nothing to prevent the good team winning.
 
   Arguably, the Evil Twin and the Mastermind are not a great combination.
-
-Q On a Mastermind day after the Demon is killed, when either the Spy or the Recluse is executed, is the winner completely up to the ST?
-A Mechanically, the ST can make either team lose if either a Spy or Recluse is executed via misregistration.
-  But the recommendation is not to have any misregistering on a Mastermind day;
-  killing the Recluse would be an evil win, and killing the Spy would be a good win.
-
-  Fearmonger and Mastermind do not play well with the misregistration abilities
-  because if the ST uses the misregistration abilities players will feel like the ST entirely decided which team won.
 
 Q If the Demon is executed and dies in F3 with the Mastermind and one good player still alive, does the game continue into a F2 day?
 A Yes.
@@ -11795,6 +12038,12 @@ A Yes.
   the good team can win by executing a good player tomorrow.
   * a good Demon is the second good player to be executed in a Leviathan game:
   the good team can win by executing the Leviathan tomorrow.
+
+Q The Demon is executed triggering the Mastermind,
+  but what happens if there is a good player executed the same day
+  (Butcher / Cerenovus / Mutant / ...)?
+A The intention of the Mastermind appears to be that the game continues into the next day
+  and it is only an execution on that day that counts for the Mastermind win.
 
 
 ===============
@@ -11931,11 +12180,23 @@ A No,
   but the Drunk gaining misinformation the same night through a Townsfolk ability that they think they have can still ping the Mathematician.
 
 Q Does the Exorcist picking the Demon register to the Mathematician?
-A Likely yes.
+A Yes, if it stops the Demon from waking as a result of it.
 
-  If the Demon should be waking up to use their ability, and cannot because of the exorcism,
+  If the Demon should be waking up to use their ability,
+  and cannot because of the exorcism,
   then their ability has functioned abnormally due to another character,
   and this registers to the Mathematician.
+
+  So, the Mathematician does not register the exorcism of:
+  * the Leviathan or Riot as they do not wake to kill;
+  * a babysitter who does not need to wake to use their own ability
+  (Baron / Boffin / Boomdandy / Goblin / Mastermind / Mezepheles / Psychopath / Vizier / Widow / Xaan / ...).
+
+  However, the Mathematician does register the exorcism of:
+  * the Yaggababble
+  because of the Yaggababble jinx with the Mathematician preventing the Demon from killing;
+  * a babysitter who should be waking to use their own ability
+  (Assassin / Cerenovus / Devil's Advocate / Fearmonger / Godfather / Harpy / Organ Grinder / Pit-Hag / Poisoner / Spy / Witch / Wraith / ...).
 
 Q Does the Fang Gu jump trigger the Mathematician?
 A No, since the Fang Gu dying instead of the first Outsider targeted is a normal part of their ability,
@@ -11984,6 +12245,16 @@ A Yes.
 Q Is the Mathematician pinged every night that there is no Demon to learn the Lunatic and their picks in a Summoner game?
 A Yes, as the Demon knows part of the Lunatic ability is functioning abnormally.
   Also the jinx between the Lunatic and the Mathematician applies: the non-existent Demon did not attack the same players as the Lunatic.
+
+Q The Lycanthrope kills a good player tonight.
+  The Lunatic then "attacks" a different player and then the Demon attacks yet another player who cannot die.
+  How does this register to the Mathematician?
+A The Mathematician number is upped twice:
+  * +1 for the Demon attacking a different player to the Lunatic, as per the Mathematician jinx with the Lunatic;
+  * +1 for the Demon's kill being blocked by a successful Lycanthrope kill.
+
+  If the Demon had instead followed the Lunatic's choice
+  then the Mathematician number would only have been upped once for the Demon's kill being blocked.
 
 Q If the Faux Paw does not or cannot misregister as evil, is the Mathematician pinged?
 A Only when the Faux Paw is checked by an alignment checking ability that learns a 'good'.
@@ -12036,6 +12307,14 @@ A No.
   Night order is important here as by the time of the Demon's attack, their target was dead.
   By attacking a corpse, the Demon's attack could never fail, since corpses cannot die.
 
+Q Does the Mathematician register an Ogre turning evil as a result of choosing the Recluse?
+A Yes.
+
+  The Ogre has picked a good player and should be good,
+  but due to the Recluse's ability to misregister as evil the Ogre has turned evil
+  which counts as the Ogre's ability functioning abnormally,
+  registering to the Mathematician.
+
 Q If the Ojo picks a character that is out of play, would that trigger the Mathematician's number?
 A No.
 
@@ -12064,9 +12343,14 @@ A Yes.
 
 Q How does the Philosopher who picks an ability while drunk or poisoned register to the Mathematician?
 A The Philosopher failing to gain the ability registers to the Mathematician on the night that they pick.
-  While the Philosopher is drunk or poisoned they can be deceived that they gained a working ability
-  so on any future night they attempt to use the ability that they think they gained and it produces a wrong result
-  the Mathematician is pinged.
+  If they are sober and healthy on subsequent nights,
+  they would correctly not be woken so nothing registers to the Mathematician
+  However, if they are still drunk or poisoned or become so
+  then they can be deceived that they gained a working ability
+  and when they wake to use their non-existent ability
+  then regardless of whether they receive correct info,
+  the Mathematician is pinged,
+  since the waking is abnormal.
 
 Q Does the Pit-Hag picking a character that is in play register to the Mathematician?
 A No, because their ability is working normally according to their own ability text.
@@ -12257,6 +12541,7 @@ A Only if the player's ability works differently to what their ability states.
   * the Poisoner fails to poison the Goon who instead makes the Poisoner drunk;
   * the Recluse misregistering as a Minion poisons the Cannibal;
   * the Recluse misregisters as evil to the Chef;
+  * the dead Recluse misregisters as evil to the Oracle;
   * the Recluse's death turns the Scarlet Woman into the Demon;
   * the Recluse misregistering as a Demon dies to the Slayer;
   * the poisoned Sailor fails to make a player drunk tonight;
@@ -12302,11 +12587,11 @@ Q Do Djinn jinxes register as abnormalities to the Mathematician?
 A There is no official stance or consensus on Djinn jinxes and the Mathematician.
 
   For example:
-  * the Pit-Hag creating the Damsel and then the ST picking who to be the Damsel;
-  * the Spy not seeing the Grimoire due to the Poppy Grower;
   * a Minion guessing the Damsel in a Spy / Widow game not ending the game;
   * the Alchemist Organ Grinder and the Organ Grinder both choose to be sober;
+  * the Pit-Hag creating the Damsel and then the ST picking who to be the Damsel;
   * the Scarlet Woman not becoming the Demon when the Fang Gu jumps to an Outsider; ...
+  * the Spy not seeing the Grimoire due to the Poppy Grower;
 
   As long as the ST is consistent and explains how they run it to their players then it can be ruled either way.
   Arguments against pinging the Mathematician include:
@@ -12330,7 +12615,7 @@ A Yes.
   While affected by drunkenness or poisoning:
   * the Recluse and the Spy cannot misregister, 
     so if checked must be seen as their true alignment (Empath / Ogre / Village Idiot / ...)
-    and character (Harlot / Ravenkeeper / Undertaker / ...);
+    and character (Dreamer / Gambler / Harlot / Ravenkeeper / Undertaker / ...);
   * the Recluse cannot misregister to the Fortune Teller as the Demon;
   * the Mayor cannot bounce their death at night;
   * the Mutant cannot be executed for breaking madness;
@@ -12694,6 +12979,9 @@ A The consensus is no, but the ST can rule that it does.
   The Minstrel works well on its home script but can have issues on custom scripts
   where the ST is advised to make their own ruling.
 
+Q Can the Recluse misregister as a Minion to the Minstrel?
+A Yes, triggering the Minstrel's ability so all other players, except Travellers, are drunk until dusk tomorrow.
+
 Q After the Minstrel is triggered, is the Scarlet Woman blocked from becoming the Demon?
 A Yes.
 
@@ -12831,14 +13119,18 @@ A At their turn in the night order when their ability is resolved,
   and will die if the Moonchild is sober and healthy and still the dead Moonchild at their turn in the night order.
 
 Q Does the Moonchild kill still happen if they become drunk or poisoned,
-  are swapped to another character (Barber / Cacklejack / Pit-Hag / ...)
-  or are resurrected / regurgitated (Al-Hadikhia / Shabaloth)?
+  are swapped to another character
+  or are revived?
 A The Moonchild kill only happens at their turn in the night order as long as they are sober, healthy and still the dead Moonchild.
 
   When the Moonchild learns that they have died, usually at the start of the day, they must pick a player.
-  If in between their picking a player and when the kill would happen they become drunk, poisoned or another character, there is no kill.
-  And if they are revived before their turn in the night order,
-  then they are treated as a new instance of the Moonchild;
+  If in between their picking a player and when the kill would happen they become drunk, poisoned or swap character,
+  (Barber / Cacklejack / Pit-Hag / ...)
+  there is no kill.
+  And if they are revived
+  (Al-Hadikhia / Shabaloth)
+  before their turn in the night order,
+  then they are treated as a new instance of the Moonchild:
   any effects due to the previous instance of the character no longer apply so the ST removes any applicable reminder tokens
   meaning that in this case the previous Moonchild's pick is no longer scheduled to die.
 
@@ -12928,7 +13220,7 @@ A General consensus is no, because deceiving them about that is not part of thei
 
   The Drunk must believe that they are a Townsfolk while the Marionette thinks that they are any good character.
   A fake Nightwatchman is not specifically supporting this deception
-  since any player, including evil characters, can be picked by the Nightwatchman
+  since any player, including evil characters, can be picked by the Nightwatchman.
 
   This is in contrast to, for example, deceiving the Lunatic that they were picked by the Exorcist,
   which is part of making the Lunatic think that they are the Demon.
@@ -13075,8 +13367,8 @@ A No.
 ======
 Q Can the Ogre be the Good Twin?
 A Yes.
-  The Ogre would learn that they are the Good Twin, before they make the Ogre pick.
 
+  The Ogre would learn that they are the Good Twin, before they make the Ogre pick.
   The Ogre can exploit their twin status to determine if they change alignment
   as should a different player later come forward as a twin,
   the Ogre would strongly suspect that they must have turned evil.
@@ -13126,7 +13418,7 @@ A No.
 Q What alignment does an Ogre have before they have chosen someone.
 A They are good.
 
-Q If the Ogre is regurgitated or resurrected (Al-Hadikhia / Shabaloth), do they pick again?
+Q If the Ogre is revived (Al-Hadikhia / Shabaloth), do they pick again?
 A Yes.
 
 Q If the Ogre's friend changes alignment, does the Ogre change alignment too?
@@ -13159,12 +13451,20 @@ A Yes.
   If their alignment changes due to another ability (Mezepheles / Summoner) they learn their new alignment,
   but if it changes because of the Ogre optional rule, that their friend changed alignment so theirs changes too, they do not learn this.
 
+Q Does the Cannibal lunching on the good Ogre gain the Ogre's immunity to drunkenness and poisoning? /
+  Would the Philosopher gaining the Ogre ability become immune to drunkenness and poisoning?
+A Yes, guaranteeing they become the alignment of whoever they pick as their friend.
+
 
 =====
 =Ojo=
 =====
-Q Does the Ojo picking the character that the Philosopher chose the ability of, cause the Philo to die?
-A No.
+Q Does the Ojo picking the character that the Philosopher chose the ability of, cause the Philosopher to die?
+A No, unless the character is out of play and the ST decides to kill the Philosopher.
+
+  The Philosopher is never the character that they have gained the ability of,
+  so the Ojo cannot directly kill the Philosopher by pointing to the corresponding character.
+  But if the character is out of play then the ST controls the kills and can decide to kill the Philosopher anyway.
 
 Q Can the Ojo attack the Poppy Grower?
 A Yes.
@@ -13193,9 +13493,8 @@ A No, just one.
   the Ojo attacks one instance of them of the ST's choice,
   who could already be dead.
 
-Q If the Ojo picks an out of play character, are kills arbitrary, meaning there can be two kills,
-  especially if there are multi-kill Demons on the script?
-A Sort of.
+Q If the Ojo picks an out of play character, are kills arbitrary?
+A Not quite.
 
   The ST can choose any number of people to die to the Ojo,
   with or without a multi-kill Demon on the script,
@@ -13229,6 +13528,13 @@ Q Does an evil Traveller who leaves the game before their call for exile is run 
 A No.
 
   Travellers who travel away are completely out of the game and cannot be seen by abilities.
+
+  If the Traveller had stayed and been exiled then they could have chosen to stay
+  since an exile does not force a player to leave the game,
+  it just kills them, assuming that they can die, similar to non-Travellers.
+  When they choose to stay in the game
+  a dead evil Traveller affects the Oracle's number,
+  but should they ever leave then they will no longer have an effect.
 
 Q Does the Oracle account for any deaths to the Demon tonight?
 A Yes.
@@ -13496,11 +13802,12 @@ A They become self-drunk and their once per game ability is used up.
   The ST could check in on the player in the morning and make sure they wanted to do that instead of trying to save their ability
   because they might have misunderstood their ability.
 
-  Gaining the ability of the Philo turns them into the Philo-Philo 
+  Gaining the ability of the Philosopher turns them into the Philosopher Philosopher
   creating a drunkenness loop
   and drunkenness / poisoning loops are resolved by all players involved being drunk / poisoned.
-  The ST could then just not bother to wake the player up anymore or they could pretend that the player has a new instance of the Philosopher ability,
-  waking them up on subsequent nights in case they wanted to use it
+  The ST could then just not bother to wake the player up anymore
+  or they could pretend that the player has a new instance of the Philosopher ability,
+  waking them up on subsequent nights in case they wanted to use it.
 
 Q The Philosopher goes Philosopher, becoming self-drunk.  The next night as the Philo-Philosopher they pick an info ability.
   The following night they are made Barista'd true, sober and healthy.
@@ -13605,7 +13912,8 @@ A Yes.
   Which is why the Pit-Hag should not make Atheists!
   But if they do,
   the ST can now use their new game-breaking rules to do anything
-  including turn the Atheist into any other character to avoid having to deal with it.
+  including turn the Atheist into any other character to avoid having to deal with it,
+  perhaps after taking the opportunity to tweak or rebalance the game.
 
 Q Can the Pit-Hag make someone the Barber, then someone else the Barber after the first one gets Fang Gu jumped?
 A If the Barber becomes the Fang Gu, then there is no Barber in play and it is valid for the Pit-Hag to make a new one.
@@ -14025,7 +14333,7 @@ A Yes.
   the Pixie would gain the ability and wake up at the corresponding point in the night order to receive their info.
 
   Similarly, if a 'you start knowing' character
-  (Alchemist / Bounty Hunter / Chef / Clockmaker / Grandmother / Investigator / Knight / Librarian / Noble / Pixie / Shugenja / Steward / Washerwoman /  ...)
+  (Bounty Hunter / Chef / Clockmaker / Grandmother / Investigator / Knight / Librarian / Noble / Pixie / Shugenja / Steward / Washerwoman /  ...)
   is killed tonight and the Pixie gains the ability
   then they would wake up after all killers, poisoners and drunkenness causers have acted to receive their info.
 
@@ -14156,7 +14464,7 @@ A After the Plague Doctor dies, a living Minion gains the Scarlet Woman ability 
 --BEST_GUESS
   Note that the Marionette, as a Minion, can be granted the Scarlet Woman ability,
   but should not be informed of this
-  since their ability prevents them from learning anything that would confirm their true identity
+  since their ability prevents them from learning anything that would confirm their true identity.
 
 Q How does the Plague Doctor jinx with the Spy work?
 A After the Plague Doctor dies, a living Minion gains the Spy ability in addition to their own ability, and learns this.
@@ -14249,15 +14557,24 @@ A No.
 ====
 =Po=
 ====
+Q Does a bone collected Po whose last choice was to charge get to kill three times?
+A No.
+
+  Players chosen by the Bone Collector are treated as having a new instance of the ability;
+  any reminder tokens due to the previous instance will have been removed from the Grimoire,
+  so tonight the Po can either choose to kill one player
+  or kill no one,
+  but not to kill three players.
+
 Q If the Po charges, is then Courtier drunk, do they retain the charge or is it expended?
 A They must pick three players the following day but none of them will die, nor will anyone they choose in the next two nights 
   while the Courtier is alive, sober and healthy.
   Compare with if they charge while drunk and then become sober, then they must pick three players who do die.
   In summary:
-  # At night: Charged
-  # In between: Gets drunk
-  # Following night: Chooses three in the night (none die)
-  # Night after that: Gets to choose one kill or charge again
+  # At night: charged;
+  # In between: gets drunk;
+  # Following night: chooses three in the night (none die);
+  # Night after that: gets to choose one kill or charge again.
 
 Q How is the Po affected by the Exorcist?
 A The Exorcist picking the Po effectively pauses the Po for one night.
@@ -14363,6 +14680,13 @@ A Yes.
 
 Q When does the Politician flip alignment in a Heretic game?
 A The Politician's changing of alignment is decided after the Heretic impacts the result of who actually won the game.
+
+  The order of events:
+  * the game ends and the winner is determined;
+  * the Heretic inverts the result;
+  * if the game ends in an evil win
+  and the good Politician was the most responsible for the good team losing
+  then they flip alignment and win with the evil team.
 
 Q Does the Politician work well in a Legion game?
 A It is not that fun - the Politician is incentivised to vote on literally any execution but their own
@@ -14804,7 +15128,7 @@ A Yes.
   Should the Preacher die or become drunk or poisoned,
   then any Vigor killed Minions who had been preached before or after their death regain their ability.
 
-Q Does a preached Minion who dies and is then resurrected (Al-Hadikhia) or regurgitated (Shabaloth) regain their ability?
+Q Does a preached Minion who dies and is then revived regain their ability?
 A No.
 
   For as long as a preached Minion remains a Minion they are preached.
@@ -15159,6 +15483,14 @@ A Nothing special is announced.
 =======
 =Pukka=
 =======
+Q How does a bone collected Pukka work?
+A They would be able to poison a player but not kill.
+
+  Players chosen by the Bone Collector are treated as having a new instance of the ability:
+  any reminder tokens due to the previous instance will have been removed from the Grimoire.
+  So the Pukka will only be able to select one player tonight
+  who will be poisoned until tomorrow dusk and then become healthy but not die.
+
 Q The Pukka poisons the Evil Twin.
   The following day, the Pukka dies.
   What happens?
@@ -15270,8 +15602,8 @@ A Either.
   and at the Pukka's turn in the night order,
   if the Monk protection is still active,
   the protected player does not die and becomes healthy.
-  (This is similar to how the Monk protecting the Lleech host does not remove the Lleech's host effect but the host is temporarily healthy.
-  Physically, the ST places the Monk's safe reminder token leaving the Pukka's poison reminder token where it is.)
+  This is similar to how the Monk protecting the Lleech host does not remove the Lleech's host effect but the host is temporarily healthy.
+  Physically, the ST places the Monk's safe reminder token leaving the Pukka's poison reminder token where it is.
 
   The Pukka's target does not need to be protected on both nights:
   if they were protected on the first night, then the Monk is free to protect someone else the following night.
@@ -15381,17 +15713,17 @@ A Their ability does not trigger.
   This is what allows the Pukka to kill characters such as the Fool, Mayor or Sailor, who might otherwise survive thanks to their own ability.
 
   But dying poisoned also means that effects which trigger upon death are disabled meaning for example that:
-  * the Pukka is not offered the Barber swap when the Barber dies
-  * a good player does not become drunk when the Sweetheart dies
-  * the ST does not get a Minion ability when the Plague Doctor dies
-  * the evil players do not get to switch their roles when the Hatter dies
-  * the evil team do not learn each other when the Poppy Grower dies
+  * the Pukka is not offered the Barber swap when the Barber dies;
+  * a good player does not become drunk when the Sweetheart dies;
+  * the ST does not get a Minion ability when the Plague Doctor dies;
+  * the evil players do not get to switch their roles when the Hatter dies;
+  * the evil team do not learn each other when the Poppy Grower dies.
   
   But while those were all bad for team evil, consider:
-  * the Banshee does not wake
-  * the Farmer does not create another Farmer
-  * the Sage can be told two non-Demon players
-  * the Ravenkeeper may be given false info
+  * the Banshee does not wake;
+  * the Farmer does not create another Farmer;
+  * the Sage can be told two non-Demon players;
+  * the Ravenkeeper may be given false info.
 
   The ST is advised to place the 'poisoned' reminder token by the 'dead' reminder token
   until any death ability is resolved.
@@ -15598,6 +15930,8 @@ A As a new instance of the Puzzlemaster:
 Q Could the Puzzlemaster who guesses correctly learn the Recluse?
 A Yes.
 
+  This might not be fun, so the ST should consider this carefully.
+
 Q Can the Puzzlemaster make a guess if they are dead?
 A No, but the drunk player is still drunk.
 
@@ -15695,7 +16029,8 @@ Q What happens when the Snake Charmer picks the Recluse?
 A There is no consensus so the ST is free to rule this interaction as they wish.
   The safest choice is that nothing happens,
   but dependent on what kind of shenanigans the ST and the group wishes and/or is comfortable with
-  then having the Recluse misregister to the Snake Charmer could cause the latter to become a Demon, a Minion or the Recluse,
+  then having the Recluse misregister to the Snake Charmer could cause the latter to become
+  a good or evil Demon, a good or evil Minion, or the good or evil Recluse
   while the former becomes the self-poisoned Snake Charmer.
 
   The choosing of a Demon and the swapping of character can be viewed as two different parts of the Snake Charmer's ability,
@@ -16005,7 +16340,7 @@ A ST decision.
 
   The arguments for:
   * the Riot ability requires that all Minions learn that they are Riot N3;
-  * once they are no longer the Marionette they lose their the "you think" ability and must learn their new character,
+  * once they are no longer the Marionette they lose their the "you think" ability and must learn their new character.
 
   Since the ST can choose when during N3 and D3 to replace the Minion tokens with Riot tokens in the Grimoire,
   it seems reasonable to rule it either way:
@@ -16061,6 +16396,7 @@ A Each Riot player.
 Q How does the Soldier work in a Riot game?
 A As per the Riot jinx with the Soldier,
   good wins if a Riot nominates and executes the Soldier on day 1 or 2.
+  On D3, deaths during the riot are not executions so the jinx no longer applies.
 D The previous version of the jinx had the Soldier being safe from all evil abilities when Riot was in play.
   Prior to that, the jinx had the Soldier not dying if they were nominated by Riot.
 
@@ -16115,9 +16451,6 @@ A If the Pit-Hag is responsible for creating Riot, then the game continues for o
   Should the Engineer create Riot after D3 then the game is over.
   If the Pit-Hag turns a Minion into the evil Engineer who survives the following day, then an instant victory is possible.
 
-Q If a player nominates themself in a Riot game, do they get to nominate again? 
-A Yes.
-
 Q Can a dead player be nominated in a Riot game?
 A Yes, but the dead player can nominate again and must do so D3.
 
@@ -16131,8 +16464,8 @@ Q What happens when a player who cannot die is nominated on a Riot day?
 A They do not die, the ST counts down from 3 and, if the nominated player does not nom, the ST noms for them.
   The only difference is that if it is the first nom, they may not immediately realize it is a Riot game.
 
-Q What happens if Riot is put in play (Engineer / Hatter / Pit-Hag / ...) after day 3?
-A RAW nothing happens, as Riot is a blank token at that point.
+Q What happens if Riot is put in play (Engineer / Hatter / Pit-Hag / ...) after D3?
+A None of the Riot ability ever takes effect and the game continues as if Riot was not in play.
 C https://discord.com/channels/569683781800296501/719898820942626817/1457087790188597464
 
 Q Do Minions act on N3 in a Riot game?
@@ -16155,7 +16488,7 @@ C https://discord.com/channels/569683781800296501/719898820942626817/14636563628
 Q Do good Minions (Barber / Cacklejack / Pit-Hag) become good Riots on D3 in a Riot game?
 A Yes.
 
-  While they are alive, good Riot must continue the Riot.
+  While they are alive, good Riot continues the riot.
   Should the last two living players be good but contain Riot, evil wins.
 C https://discord.com/channels/569683781800296501/719898820942626817/1468443058503946291
 
@@ -16166,7 +16499,7 @@ A One; every other evil player starts as a Minion.
   At any point on N3 or on D3, before nominations start, every Minion regardless of alignment becomes Riot
   and must die in the riot for the good team to win.
 
-Q If a player self-nominates on D3 of a Riot game, do they get to nominate a second time?
+Q If a player self-nominates on D3 of a Riot game, do they get to nominate again?
 A Yes.
 
 Q What happens if no player is nominated on D3 of a Riot game?
@@ -16181,6 +16514,11 @@ A No, just the Minions are swapped.
 Q If a protected player is nominated during a riot, what happens?
 A The protection (Fool / Sailor / Tea Lady)
   means the player would not die but they would still need to nominate.
+
+Q The night order for Riot says that the ST "may" wake the Minions to tell them they are now Riot.
+  Is it not mandatory to make Minions Riot N3?
+A The ST does not have to change the Minions during that night;
+  they can change at any point before D3 nominations, which can include day time when it is too late to inform them.
 
 
 ======
@@ -16224,7 +16562,8 @@ Q Does a new instance of the Sailor created mid game
   (Barber / Cacklejack / Cannibal / Damsel / Philosopher / Pit-Hag / ...)
   get to drink the night that they are created?
 A Philosopher Sailor and Cannibal Sailor sure, otherwise no, because it would already be past the Sailor's turn in the night order.
-  Not drinking means that they cannot die that night or the following day.
+  Not drinking means that they cannot die that night or the following day,
+  unless targeted by another source of drunkenness or poisoning or the Assassin!
 
 Q Can the Sailor get an evil player drunk?
 A Yes.
@@ -16242,6 +16581,16 @@ A Yes.
 Q Who can the Sailor drink with? /
   Can the Sailor drink with Travellers.
 A Any living player, including a Traveller, is a valid target.
+
+Q Would the revived Sailor be immortal until tomorrow night?
+A Likely yes.
+
+  Revival abilities (Al-Hadikhia / Professor / Shabaloth)
+  are all run past the Sailor's point in the night order where they would have to choose a player and potentially make themself drunk.
+  With no possibility of placing their own reminder token next to their character token,
+  the Sailor cannot make themself drunk tonight so,
+  unless targeted by some other form of drunkenness or poisoning,
+  they can only die to the Assassin tonight.
 
 
 =======
@@ -16377,6 +16726,21 @@ A Yes.
 ===========
 =Shabaloth=
 ===========
+Q Tonight, the Shabaloth changes player.
+  Can one of the victims to the previous instance of the Demon still be regurgitated tonight?
+A No.
+
+  Regurgitation, if it happens,
+  always happens at the Shabaloth's turn in the night order,
+  before they are woken for their kills.
+  But, since the Demon has swapped player
+  (Barber / Hatter / Snake Charmer / ...)
+  they are treated as a new instance of the Demon,
+  and more importantly the player who is no longer the Demon has
+  all the reminder tokens due to their previous Demon ability removed from the Grimoire.
+  Consequently,
+  there are no longer any viable regurgitation options for the ST tonight.
+
 Q The Shabaloth is bone collected the night after they died.
   Could one of their previous picks be regurgitated tonight?
 A No.
@@ -16399,9 +16763,12 @@ A Yes, but don't.
   The night after the new Shabaloth eats the dead Shabaloth the ST has the choice to regurgitate them.
   But the ST should never use the Shabaloth's ability to resurrect another Demon.
 
-Q If the Shabaloth sinks a kill into a dead player, can that player be regurgitated the next night even though they were not killed by the Shabaloth?
-A Yes, since the Shabaloth's ability is "a player you chose last night might be regurgitated";
-  it does not specify needing to be the killer.
+Q If the Shabaloth sinks a kill into a dead player,
+  can that player be regurgitated the next night even though they were not killed by the Shabaloth?
+A Yes.
+
+  The Shabaloth's ability is "a player you chose last night might be regurgitated";
+  it does not specify that the Demon needs to be that player's killer.
 
 Q The Shabaloth dies and the game continues (Evil Twin / Mastermind / Scarlet Woman / ...).
   Can the dead Shabaloth's kills be regurgitated?
@@ -16409,7 +16776,7 @@ A No.
 
   The Shabaloth that picked those players no longer has an ability, so there can be no regurgitation.
 
-Q When four players go to sleep with the living Shabaloth amongst them is the game effectively over?
+Q When four players go to sleep with the living Shabaloth among them is the game effectively over?
 A No.
 
   Regurgitation happens before the Shabaloth kills,
@@ -17230,6 +17597,15 @@ Q What happens when the Pit-Hag turns the Demon into the Summoner?
 A Assuming it is before N3, then the game is now a Summoner game.
   The game continues and a new Demon will be summoned N3.
 
+Q If the Plague Doctor dies before N3,
+  could the ST potentially make use of the Summoner ability?
+A Yes.
+
+  This could happen in a game starting with a Demon or one that already contains the Summoner.
+  The ST could then add another Demon to the game,
+  perhaps turning a good player into another Legion if it is a Legion game.
+  Although it might be more sensible just to change the Demon type.
+
 Q How does the Summoner work in a Poppy Grower game?
 A As per the jinx, if the Poppy Grower is alive, sober and healthy when the Summoner acts,
   then while the Summoner chooses which Demon, the ST chooses which player.
@@ -17529,6 +17905,11 @@ A If there is a chance that a player could be the Butler then they must behave a
   Any player with the waking pattern of the Butler must assume that they are the Butler.
   So if they picked a player N1 then they can only vote with that player.
 
+Q Would a player break Cerenovus madness by claiming to know what they are while alive in a Tor game?
+A Probably not.
+
+  Tor and madness is weird...
+
 Q What does a 'you think' character (Drunk / Lunatic / Marionette) learn when they die in a Tor game?
 A What they think they are.
 
@@ -17550,6 +17931,13 @@ A No.
 Q Does the Ogre learn their alignment in a Tor game?
 A Yes.
 
+Q Does the Summoner learn bluffs in a Tor game?
+A Probably, but it is not recommended.
+
+  Character abilities work as normal in a Tor game,
+  but showing three characters to the Summoner will tip them off to their identity,
+  going against the intention of the Tor.
+
 Q How does the Zealot work in a Tor game?
 A If a player does not wake, then they must assume that they are the Zealot and vote on everything.
 
@@ -17558,11 +17946,6 @@ A Yes.
 
 Q When a Minion or Demon dies in a Tor game, do they get the Minion / Demon info?
 A No, they just learn their alignment and character.
-
-Q Would a player break Cerenovus madness by claiming to know what they are while alive in a Tor game?
-A Probably not.
-
-  Tor and madness is weird...
 
 Q How does the Wraith work in a Tor game?
 A The Wraith's ability essentially nullifies Tor for the evil team.
@@ -17953,11 +18336,14 @@ A No.
 
   Character swaps essentially reset the characters; they are replaced with new instances of the characters.
   So after the player swap,
-  the instance of the Vigor that was giving dead Minions their abilities and causing the poisoning no longer exists
+  the instance of the Vigormortis that was giving dead Minions their abilities and causing the poisoning no longer exists
   so those Minions lose their abilities and their neighbours become healthy.
 
-  Additionally, the new Vigor cannot reactivate their dead Minions' abilities by attacking their corpses, 
+  Additionally, the new Demon cannot reactivate their dead Minions' abilities by attacking their corpses,
   because attacking an already dead player does not kill them.
+
+  Note that some STs will house rule that the Minions do keep their ability and the poisoning persists
+  which is fine as long as the ST communicates this clearly to their group.
 
 Q If the Vigormortis is changed to another Demon (Cacklejack / Engineer / Hatter/ Pit-Hag),
   what happens to Minions they previously killed?
@@ -18285,8 +18671,7 @@ D Previously, the jinx was if the Vizier loses their ability, they learn this an
 Q Is the Fearmonger and the Vizier a broken combination?
 A No because as per the jinx, the Vizier wakes with the Fearmonger, learns who they choose and cannot choose to execute that player.
 
-Q The Golem can kill the Organ Grinder but not the Vizier, correct?
-A Correct. The Vizier cannot die during the day for any means, unless drunk or poisoned.
+
 
 Q Can the Vizier force through an execution before the Gunslinger has a chance to shoot?
 A Yes.
@@ -18352,7 +18737,7 @@ A It is because the Vizier can completely pollute the Town Crier's information b
 Q Is the drunk / poisoned Vizier still announced on their first day?
 A No.
 
-  It is the Vizier ability that causes the announcement.
+  It is the Vizier ability that causes the announcement
   and since they are drunk / poisoned they remain unannounced.
   Additionally, they  cannot force through an execution and can die during the day.
   The announcement is postponed to the day that they are sober and healthy for the first time,
@@ -18388,7 +18773,8 @@ A All players immediately learn who the new Vizier is,
 
   Remember that town never learns when a player stops being the Vizier.
 
-Q If the Vizier becomes a different character (Barber / Cacklejack / Engineer / Hatter / Imp / Pit-Hag / Summoner / ...) is this announced?
+Q The Vizier becomes a different character.
+  Does the ST announce this?
 A No.
 
   The Vizier ability causes an announcement,
@@ -18399,9 +18785,10 @@ A No.
   potentially wasting a day if they are wrong.
 
   When the possibility exists on a script for the Vizier to change character
+  (Barber / Cacklejack / Engineer / Hatter / Imp / Pit-Hag / Summoner / ...)
   it is best that the ST never prompt the Vizier to use their ability,
   instead having the Vizier speak up,
-  so as to avoid giving away something has happened later in the game,
+  so as to avoid giving away something has happened later in the game.
 
 Q Can the Vizier force an execution on herself?
 A Yes.
@@ -18860,12 +19247,12 @@ A Yes. The Vortox only affects Townsfolk abilities and the ping comes from the W
 Q Are Townsfolk with a non-Townsfolk ability affected by the Vortox?
 A Yes.
 
-Q Are Outsider abilities affected in a Vortox game if they are gained by a Townsfolk (Cannibal / Philosopher)?
+Q Are Outsider abilities affected in a Vortox game if they are gained by a Townsfolk?
 A Yes.
 
-  RAW, Townsfolk who gain an Outsider ability are still affected by the Vortox's falsifying of information:
+  RAW, Townsfolk who gain (Cannibal / Philosopher) an Outsider ability are still affected by the Vortox's falsifying of information:
   * the Cannibal / Philosopher Snitch causes each Minion to learn three in play characters;
-  * the Vortox learns the wrong player as their Cannibal / Philosopher Lunatic and the wrong player(s) for their pick(s);
+  * the Vortox learns the wrong player as their Cannibal / Philosopher Lunatic and the wrong player(s) for their pick(s).
 
   While this is the consensus,
   if the ST would like to rule otherwise they can do so,
@@ -18993,6 +19380,7 @@ A ST decision.
   * in a game where no evil players are sat next to each other,
     the Chef's incorrect one, due the Recluse misregistering as evil,
     is instead flipped to a correct zero;
+  * the Faux Paw is learned as good by a Village Idiot;
   * the Recluse, misregistering as evil, is correctly seen as good by alignment checkers (Cult Leader / Empath / Steward / Village Idiot / ...);
   * the Spy, misregistering as good, is correctly seen as evil by alignment checkers;
   * the Recluse, falsely misregistering as a Minion, is shown in a pair to the Librarian who correctly learns that there is a Recluse in this game;
@@ -19018,12 +19406,14 @@ Q If the Fool does not die by execution for the first time, does it count as a s
 A Yes, any execution will satisfy the Vortox's condition, even if it does not lead to death.
 
 Q Are Vortox proof complex questions allowed?
-A RAW, it is legal, but many storytellers, including the game's creator, do not allow them since they break the spirit of the game,
+A ST decision.
+
+  RAW, it is legal, but many storytellers, including the game's creator, do not allow them since they break the spirit of the game,
   and the ST has enough to deal with as it is.  If the ST and the group consider them acceptable then go for it.
 
   An example of such: is only one of these statements true:
-  # the Demon is a Vortox
-  # <a regular Artist question>
+  # the Demon is a Vortox,
+  # <a regular Artist question>.
 
   where the answer to the whole question will be "yes" if the answer to the regular question is "yes" and "no" if "no" regardless of whether the Vortox is in play or not.
 
@@ -19097,7 +19487,7 @@ A Voting returns to normal until the Voudon is sober and healthy.
 
   If a dead player spends their vote token while the Voudon is drunk or poisoned,
   then they can only vote again once the Voudon is sober and healthy
-  but can never vote again should the Voudon's ability once again be disabled (drunkenness, poisoning, death, exile, ...)
+  but can never vote again should the Voudon's ability once again be disabled (drunkenness, poisoning, death, exile, ...).
 
 Q In a Voudon game, would a negative vote be enough to place a player on the block?
 A Yes.
@@ -19108,6 +19498,9 @@ A Yes.
   If the Thief makes the vote tally negative,
   perhaps with the help of the Bureaucrat, the Banshee or the God of Ug,
   it still counts.
+
+Q Can a dead player who has used their vote token vote while the Voudon is in play?
+A Yes.
 
 
 =============
@@ -19494,7 +19887,9 @@ A Yes.
   The Xaan's poisoning does not start until their turn in the night order on night X,
   meaning that the Philosopher, who acts earlier in the night, was healthy at the time of the choice,
   so the ability was gained.
-  Remember that any info the Philosopher would gain from an info ability is arbitrary while the poisoning is in effect.
+  But any info the Philosopher would gain from an info ability is arbitrary while the poisoning is in effect,
+  which is from when the Xaan triggers to the end of the following day,
+  but thereafter it can gain true info.
 
 Q Does the Poppy Grower still have an effect in a Xaan 1 game?
 A Yes.
@@ -19577,8 +19972,9 @@ A Yes.
 
   The Banshee would be announced and the Sage would learn the Yaggababble as one of two players.
 
-Q What is the Exorcist jinx with the Yaggababble?
-A If the Exorcist chooses the Yaggababble, the Yaggababble ability does not kill tonight.
+Q What is the Yaggababble jinx with the Exorcist?
+A If the Exorcist chooses the Yaggababble,
+  the Yaggababble ability does not kill tonight.
 
 Q On a Minstrel day, could the Yaggababble kill the Minstrel by saying their phrase?
 A No, the Yaggababble is drunk.
@@ -19650,10 +20046,20 @@ A ST decision.
 Q Can a player still complete their Zenomancer quest after they die or change character?
 A Yes.
 
+Q When does a player get their Zenomancer info?
+A ST decision, likely dependent on the nature of the quest.
+  It may first involve the player going up to the ST to tell her that they have achieved their task.
+
 
 =========
 =Zombuul=
 =========
+Q Can the Chambermaid select the misregistering as dead Zombuul?
+A No.
+
+  The Zombuul misregisters as dead to all abilities
+  and the Chambermaid is only permitted to select living players.
+
 Q Does the Clockmaker see the misregistering as dead Zombuul?
 A Yes.
 
@@ -19689,11 +20095,12 @@ Q Does the Zombuul misregister as dead to the Mayor?
 A Yes.
 
   In a final three
-  consisting of only two apparently alive players, one of whom is the Mayor, and the misregistering as dead Zombuul,
+  consisting of only two apparently alive players, one of whom is the Mayor, and the misregistering as dead sober and healthy Zombuul,
   the Mayor win cannot happen,
   since from the Mayor's perspective there are only two left alive.
   But in a final four
-  consisting of three apparently alive players, one of whom is the Mayor, and the misregistering as dead Zombuul,
+  consisting of three apparently alive players, one of whom is the Mayor,
+  and the misregistering as dead sober and healthy Zombuul,
   the Mayor's win condition can be triggered by not executing today.
   In fact,
   if the town feels confident that it is a Zombuul game
@@ -19704,7 +20111,7 @@ Q If the Zombuul loses its first life, would an Oracle's number rise by one?
 A Yes.
 
 Q Does the Zombuul misregister as dead to the Professor?
-A Yes
+A Yes.
 
   The Zombuul would not be resurrected, since they are not a Townsfolk,
   and the Professor's once per game ability is now used up.
@@ -19790,8 +20197,11 @@ A No.
   then evil wins.
 
 Q If the Zombuul that has not already died once is killed while drunk or poisoned, what happens?
-A The drunk or poisoned Zombuul dies for real even if they have not used their extra life,
-  ending the game unless there is a reason for it to continue (Evil Twin / Mastermind / ...)
+A The Demon dies.
+
+  The Demon dies for real,
+  even though they have yet to use their extra life,
+  ending the game unless there is a reason for it to continue (Evil Twin / Mastermind / ...).
 
 Q Would executing a dead player stop the Zombuul from killing tonight?
 A No.
@@ -19850,7 +20260,7 @@ A From the players' perspective nothing has changed, the former Zombuul still ap
 
   Passive abilities (Cult Leader / Empath / King / Oracle / Tea Lady / ...) now interact with the former Zombuul
   but she still cannot legally be targeted by abilities
-  that can only target living players (Chambermaid / Devil's Advocate / Sailor / Snake Charmer / ...)
+  that can only target living players (Chambermaid / Devil's Advocate / Sailor / Snake Charmer / ...).
 
   The base script for the Zombuul does not contain any character changers
   and they do not work well together;
@@ -19971,9 +20381,9 @@ A Each Demon's choices are still taken, which the ST does not have to abide by,
   However, it would not be legal to kill the Fang Gu and have some other random unselected Outsider converted instead.
 
   In full, the ST's options are:
-  # The Fang Gu kills the Outsider, so the jump happens i.e. the normal Demon kill goes through; any other deaths are due to the PH.
-  # The Fang Gu does not kill the Outsider, so there is no jump and the Outsider remains alive i.e. the PH's "deaths are arbitrary" ability
-  # The Fang Gu does not kill the Outsider, but the Pit-Hag does, so the Outsider dies but there is no jump i.e. the PH's arbitrary deaths ability
+  # The Fang Gu kills the Outsider, so the jump happens i.e. the normal Demon kill goes through and any other deaths are due to the PH;
+  # The Fang Gu does not kill the Outsider, so there is no jump and the Outsider remains alive i.e. the PH's "deaths are arbitrary" ability;
+  # The Fang Gu does not kill the Outsider, but the Pit-Hag does, so the Outsider dies but there is no jump i.e. the PH's arbitrary deaths ability.
 
 Q If the Pit-Hag creates the Fang Gu and then the Fang Gu chooses an Outsider at night, and the ST allows his kill to go through,
   does this also make the Fang Gu jump? Does the kill come from the Pit-Hag's ability or not?
@@ -19984,7 +20394,7 @@ Q If the Pit-Hag changes the Demon into the Fang Gu, can the Fang Gu jump that s
   Does the Demon's choice matter at all that night or, because of the Pit-Hag's deaths are arbitrary ability, are all deaths caused by the Pit-Hag instead of the Demon?
 A The ST can allow the Fang Gu to jump.
 
-  ..ST's options are as follows, assuming the new Fang Gu chooses an Outsider when deaths are arbitrary:
+--ST's options are as follows, assuming the new Fang Gu chooses an Outsider when deaths are arbitrary:
 
   If the new Fang Gu targets an Outsider then, since deaths are arbitrary, the choices are:
   # the chosen Outsider is PH protected and does not die;
@@ -19998,6 +20408,17 @@ A The ST can allow the Fang Gu to jump.
 
 
 :droisoning:
+Q Does a drunk or poisoned "you start knowing" character learning incorrect info on their first night
+  get their info corrected the first night that they are sober and healthy?
+A No.
+
+  Their
+  (Bounty Hunter / Chef / Clockmaker / Grandmother / Investigator / Knight / Librarian / Noble / Pixie / Shugenja / Steward / Washerwoman / ...)
+  info is never retroactively corrected.
+  The Bounty Hunter at least has a chance to learn an actually evil player at some point,
+  and there is always the potential for the Cannibal to gain correct info
+  or for the affected player to be revived (Al-Hadikhia / Professor / Shabaloth) and gain true info.
+
 Q Are character checkers and character learners affected
   if the player they are checking / learning is affected by drunkenness or poisoning?
 A No.
@@ -20132,11 +20553,11 @@ Q If a player swaps character, do any effects on them disappear?
 A No, unless they were due to their previous character.
 
   Effects such as curses, drunkenness, madness and poisoning are tied to the character causing the effect, not the one being targeted.
-  So, after swapping character (Barber / Cacklejack / Engineer / Hatter / Pit-Hag / Summoner / ...) :
+  So, after swapping character (Barber / Cacklejack / Engineer / Hatter / Pit-Hag / Summoner / ...):
   * the self-poisoned Snake Charmer is no longer poisoned;
-  * the Sailor making themself drunk becomes sober;
+  * the Sailor making themself drunk becomes sober.
 
-  whereas:
+  In contrast:
   * the Barista doubled player still acts twice;
   * the player made drunk by the Courtier, Innkeeper, Puzzlemaster, Sailor, or Sweetheart remains drunk;
   * the player poisoned by the Poisoner, Pukka, Widow or Xaan remains poisoned,
@@ -20254,7 +20675,7 @@ A They mechanically work the same, the difference is pretty much just flavour.
 
   If an ability makes a player drunk or it makes a player poisoned, it has the same effect:
   any information is arbitrary and mechanical based abilities do not work at all,
-  whether that is killing, protecting or causing other players to receive information
+  whether that is killing, protecting or causing other players to receive information.
 
   Drunkenness tends to be caused by good player abilities while poisoning is caused by evil.
   Being drunk and being poisoned are technically different for the purposes of Savant statements and Artist questions,
@@ -20282,7 +20703,7 @@ A The player concerned is drunk / poisoned until the ability naturally ends.
   their ability stops working,
   so they become sober and healthy and their ability reactivates,
   so they become drunk / poisoned,
-  creating an endless loop of drunkenness / poisoning which is resolved by applying the drunkenness / poisoning
+  creating an endless loop of drunkenness / poisoning which is resolved by applying the drunkenness / poisoning.
 
   Where an ability specifies a duration such as "until dusk" the effect does eventually end:
   * the Innkeeper becomes self-drunk for the rest of tonight and tomorrow after they chose themself and the ST decided that they should be the drunk one;
@@ -20311,6 +20732,26 @@ A Their once per game ability is spent and they do not gain the ability they cho
 
 
 :demon:
+Q Does it always count as a Demon kill no matter what ability the Demon uses to kill with? /
+  Does the Grandmother die if the grandchild dies to the Demon using any ability? /
+  Does the Banshee activate if they die to the Demon using the Lycanthrope ability granted by the Boffin?
+A ST decision.
+
+  For sure,
+  if a player dies to a Demon using their regular killing ability
+  or to a player killing with their non-Demon ability
+  (Assassin / Cerenovus / Gangster / Gnome / Godfather / Golem / Gossip / Gunslinger / Harpy / Lycanthrope / Moonchild / Psychopath / Slayer / Witch / Vizier / ...)
+  but while babysitting Lil' Monsta
+  then it counts as dying to the Demon
+  which matters for abilities triggered by such
+  (Banshee / Grandmother / Sage).
+
+  However, it is debated whether deaths from Boffin granted abilities
+  (Golem / Gossip / Lycanthrope / Moonchild / ...)
+  are due to the Demon's ability or the Boffin's.
+  So as with all unclear interactions,
+  the ST should decide how they wish to handle this, communicate this to their players and be consistent.
+
 Q If there are multiple Demons, would they all learn each other N1?
 A Yes, unless the Minion and Demon info steps are skipped (Poppy Grower).
 
@@ -20521,6 +20962,11 @@ A No, just they just learn who is on the evil team, not specific characters.
 
 
 :voting:
+Q How is the majority of votes needed calculated when there are an odd number of living players?
+A Round up.
+
+  For example, at nine living players it would take five votes to put a player on the block.
+
 Q If a player has multiple vote modifiers, what happens?
 A Voting modifiers (Banshee / Bureaucrat / God of Ug / Thief) stack.
 
@@ -20558,7 +21004,7 @@ A No.
   Exiles are not executions so:
   * they do not require or use a vote token;
   * they require a majority of all players, not just living players;
-  * do not end the day;
+  * do not end the day.
 
   Additionally an exile does not interact with any ability that specifies executions, voting or nominating so:
   * the Banshee cannot support the exile twice;
@@ -20690,7 +21136,7 @@ A No.
   as it can be pretty unbalanced.
 
 Q Can Traveller tokens be placed in the bag?
-A Yes
+A Yes.
 
   Usually Travellers are assigned because a player arrives late or wants to leave early,
   or perhaps they do not want the stress of being the Demon,
@@ -20946,15 +21392,6 @@ A Yes.
   every other player knows their character,
   but they do not learn their alignment.
 
-Q If a Traveller is exiled, are they removed from the game?
-A No, they are treated like a dead player with one vote for the rest of the game.
-
-  Exile is death for a Traveller,
-  and as with all players that die,
-  their life token is flipped over and they are given a vote token
-  to show that they have one vote left for the rest of the game.
-  But as a Traveller the player is still free to leave the game early if they wish to.
-
 Q Do Travellers count for the King's ability?
 A Yes.
 
@@ -20966,7 +21403,7 @@ A Yes.
   then they cease to exist affecting when the King starts seeing information.
 
 Q Do Travellers count towards evil's win condition of surviving to final two?
-A No
+A No.
 
   Everyone knows that they cannot be the Demon,
   so if at any time there are only two non-Travellers alive then evil's win condition is met,
@@ -21001,6 +21438,16 @@ A They tend to unbalance the game.
   because at those numbers the Traveller's ability/alignment may have too much of an impact balance-wise,
   and the game will be going pretty quickly anyway. 
 
+-------combine
+Q If a Traveller is exiled, are they removed from the game?
+A No, they are treated like a dead player with one vote for the rest of the game.
+
+  Exile is death for a Traveller,
+  and as with all players that die,
+  their life token is flipped over and they are given a vote token
+  to show that they have one vote left for the rest of the game.
+  But as a Traveller the player is still free to leave the game early if they wish to.
+
 Q If a Traveller is exiled, do they still retain a place in the circle affecting neighbours? 
 A Yes.
 
@@ -21015,6 +21462,7 @@ A No.
   including anything "even when dead" related.
   Their seat around the circle is also removed,
   meaning that their former neighbours now neighbour each other.
+-----
 
 Q Do Travellers count for the majority needed to put a player on the block?
 A Yes, if they are alive.
@@ -21090,6 +21538,15 @@ A No.
 
 
 :misc:
+Q What happens if Outsider modification makes the Outsider count negative?
+A The Outsider count resets to zero.
+
+Q During the night, a player dies meaning that there are only two players alive.
+  Does the ST still complete the night phase?
+A No.
+
+  The game immediately ends at two alive so there is no need for the ST to continue with the night order.
+
 Q Does it stop being an arbitrary deaths night if the ability that triggered it is lost?
 A No.
 
@@ -21570,23 +22027,29 @@ A Yes.
   then they should use the appropriate reminder tokens (correct gossip, Demon voted, ...) throughout the game
   so that the information is ready to give out when the change happens.
 
-Q If a new instance of a character with [setup abilities] (Balloonist / Baron / Bounty Hunter / Choirboy / Fang Gu / Godfather / Vigormortis / ...)
-  enters mid game (Alchemist / Apprentice / Barber / Cacklejack / Cannibal / Damsel / Engineer / Hatter / Philosopher / Pit-Hag / Pixie / Summoner / ...),
+Q If a new instance of a character with [setup abilities]
+  enters mid game,
   do these effects still happen?
-A No, setup abilities have no effect if they come into play after setup.
+A No, except where a jinx specifies otherwise.
+
+  Setup abilities
+  (Balloonist / Baron / Bounty Hunter / Choirboy / Fang Gu / Godfather / Vigormortis / ...)
+  have no effect if they come into play after setup
+  (Alchemist / Apprentice / Barber / Cacklejack / Cannibal / Damsel / Engineer / Hatter / Philosopher / Pit-Hag / Pixie / Summoner / ...).
   Generally, when a player gains an ability mid game, any "you start knowing x" or "X knows who you are" happen, but any [setup ability] does not.
 
   So for example a new instance of the:
   * Baron [+2 Outsiders] does not turn Townsfolk into Outsiders;
   * Bounty Hunter [1 Townsfolk is evil] does not turn a Townsfolk evil;
   * Balloonist [+1 Outsider] ability does not turn a Townsfolk into an Outsider;
-  * Choirboy [+the King] does turn someone into the King
+  * Choirboy [+the King] does turn someone into the King.
 
   There are exceptions due to jinxes:
-  * the ST gaining the Baron ability via the Plague Doctor does turn two Townsfolk into Outsiders
-  * the Engineer creating Legion [most players are Legion] turns multiple players into Legion
-  * the Engineer or the Pit-Hag creating Riot [all Minions are Riot] turns evil players into Riot
-  * the Philosopher gaining the Bounty Hunter ability might turn a Townsfolk evil
+  * the ST gaining the Baron ability via the Plague Doctor does turn two Townsfolk into Outsiders;
+  * the Philosopher gaining the Bounty Hunter ability might turn a Townsfolk evil.
+D Prior to updates to interactions and jinxes, exceptions also included:
+  * the Engineer creating Legion [most players are Legion] turns multiple players into Legion;
+  * the Engineer or the Pit-Hag creating Riot [all Minions are Riot] turns evil players into Riot.
 
 Q Can the Drunk who believes that they are the Alchemist Mezepheles be deceived into believing that they have turned themself evil? /
   Can the Drunk who must believe that they are a Townsfolk also be deceived about their alignment? /
@@ -21612,12 +22075,12 @@ A This is a jinx between a pair of characters where only one of those characters
   Typically this is because the characters just fundamentally do not work together.
 
   These pairings include:
-  * Baron and Heretic
-  * Godfather and Heretic
-  * Lleech and Heretic
-  * Pit-Hag and Heretic
-  * Spy and Heretic
-  * Widow and Heretic
+  * Baron and Heretic,
+  * Godfather and Heretic,
+  * Lleech and Heretic,
+  * Pit-Hag and Heretic,
+  * Spy and Heretic,
+  * Widow and Heretic.
 
   It would be best to not have scripts with these pairings
   but when the possibility exists
@@ -21755,7 +22218,7 @@ A No, most of the time.
 
 Q Can a repeated instance (Al-Hadikhia / Barber / Bone Collector / Cacklejack / Cannibal / Pit-Hag / Philosopher / Pixie / Professor / Shabaloth ...)
   of a "you start knowing" ability
-  (Alchemist / Bounty Hunter / Chef / Clockmaker / Grandmother / Investigator / Knight / Librarian / Noble / Pixie / Shugenja / Steward / Washerwoman / ...)
+  (Bounty Hunter / Chef / Clockmaker / Grandmother / Investigator / Knight / Librarian / Noble / Pixie / Shugenja / Steward / Washerwoman / ...)
   get the same info as the original instance did?
 A Yes.
 
@@ -21769,7 +22232,7 @@ A Yes, the same night after drunkenness, poisoning and killing abilities have ac
   or that they become drunk or poisoned before they receive their info.
 
   Any 'you start knowing' ability
-  (Alchemist / Bounty Hunter / Chef / Clockmaker / Godfather / Grandmother / Investigator / Knight / Librarian / Mezepheles / Noble / Pixie / Shugenja / Steward / Washerwoman / Widow / ...)
+  (Bounty Hunter / Chef / Clockmaker / Godfather / Grandmother / Investigator / Knight / Librarian / Mezepheles / Noble / Pixie / Shugenja / Steward / Washerwoman / Widow / ...)
   that is created (Barber / Cacklejack / Engineer / Hatter / Huntsman / Pit-Hag / ...),
   gained (Cannibal / Philosopher / Pixie / ...),
   or revived (Al-Hadikhia / Bone Collector / Professor / Shabaloth)
@@ -21840,12 +22303,14 @@ A Yes, but it will require sourcing additional copies of the same token to place
   The ST should then inform their players what the Bootlegger has been used for.
   # the most straightforward method: use the Pope, a Loric character specifically for allowing good characters to be duplicated.
 
-Q Do dead characters register for abilities that refer to in play or not in play (Alchemist / Philosopher / Pit-Hag / Plague Doctor / Snitch ...)?
-A Players who are dead are still their character, and so are still in play.
-  * the Philosopher who gains the ability of a dead character means that character is dead and drunk
-  * the Pit-Hag who wants to create another Barber will first have to change the dead Barber to some other character
-  * after the Plague Doctor dies the dead in play Fearmonger means the Witch cannot gain this ability, unless all Minion abilities are in play
-  * the Pit-Hag turning the dead Fearmonger into the Witch means the Alchemist can no longer have the Witch ability
+Q Do dead characters register for abilities that refer to in play or out of play?
+A Dead players are still their character and so are still in play, meaning that:
+  * the Philosopher who gains the ability of a dead character causes the corresponding player to be dead and drunk;
+  * the Pit-Hag who wants to create another Barber will first have to change the dead Barber to some other character;
+  * a sober and healthy mid game Snitch cannot cause a Minion to see the character of a dead good player.
+D Previously, the Alchemist and Plague Doctor were restricted to out of play Minion abilities, so:
+  * after the Plague Doctor died, a dead in play Fearmonger meant that another Minion could not have gained this ability, unless all Minion abilities were in play;
+  * the Pit-Hag turning a dead player into the Fearmonger meant that the Alchemist starting with this ability could no have it.
 
 Q Can a Demon be good?
 A Yes.
@@ -22091,7 +22556,7 @@ A RAW, just their new character.
   * the Lunatic turned into an evil Demon by the Summoner will learn that they are now evil.
 
 Q When are changes to living status updated in the Town Square?
-A When they are announced by the ST
+A When they are announced by the ST.
 
   The square is theoretically managed by the town,
   so any night deaths or revivals can be accounted for when they are announced in the morning by the ST,
@@ -22182,13 +22647,15 @@ A A player can use their daytime ability
   but is within their rights to force the Slayer to wait until tomorrow to use their once per game ability,
   and will not allow it all if it was the Slayer's execution, since they are dead.
 
-Q Does a gained ability (Apprentice / Boffin / Cannibal / Philosopher / Pixie)
-  affect what is seen by character checkers (Dreamer / Gambler / Grandmother / Harlot / Ravenkeeper / Undertaker / ...)?
-A No, they are always seen as their character, not the gained ability.
+Q Does a gained ability affect what is seen by character checkers?
+A No; they are always seen as their character, not the gained ability.
 
-  An ability gainer just gains the ability of another character;
+  An ability gainer
+  (Apprentice / Boffin / Cannibal / Philosopher / Pixie)
+  just gains the ability of another character;
   they do not become that character.
-  So regardless of any gained ability they are always seen as their token in the Grimoire by abilities that check character.
+  So regardless of any gained ability they are always seen as their token in the Grimoire by abilities that check character
+  (Dreamer / Gambler / Grandmother / Harlot / Ravenkeeper / Undertaker / ...).
 
 ----generalise
 Q Are character swaps due to the Pit-Hag clarified with the "this character chose you" info token?
@@ -22215,6 +22682,6 @@ A No.
 Q Does a player still wake if they are killed tonight?
 A This likely depends on the night order.
 
-  The would still have woken if they acted before their killer in the night order
+  They would still have woken if they acted before their killer in the night order
   and might still wake after their killer if they have an ability that is triggered by being killed.
   Otherwise, a dead player has no ability so would not wake tonight at their turn in the night order.

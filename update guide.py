@@ -488,7 +488,7 @@ Extra += [ "good", "evil", "alive", "dead"]
 # concepts
 Extra += [ "nomination | nominate","execution | execute | executing", "exile"]
 Extra += [ "register | registration", "vote | voting" ]
-Extra += [ "alignment", "jinx", "resurrect", "regurgitate | regurgitation"]
+Extra += [ "alignment", "jinx", "revive | resurrect | regurgitate | regurgitation"]
 Extra += [ "madness", "setup", "protect" ]
 Extra += [ "in play", "out of play", "bluff", "mid game"]
 Extra += [ "Teensyville", "grimoire", "storyteller | ST" ]
@@ -506,7 +506,7 @@ all_the_words = {"Townsfolk":[ {"Preacher":"Preacher | preach",
                              "Xaan":"Xaan | night X"}.get(item, item) for item in Minion],
                  "Demon":[ {"Lil' Monsta":"Lil' Monsta | babysit"}.get(item, item) for item in Demon],
                  "Traveller":[ {"Bone Collector":"Bone Collector | bone collect",
-                                "Ghome":"Gnome | amigo"}.get(item, item) for item in Traveller],
+                                "Gnome":"Gnome | amigo"}.get(item, item) for item in Traveller],
                  "Fabled":[ {"Doomsayer":"Doomsayer | doomsay"}.get(item, item) for item in Fabled],
                  "Extra":[ {"Storyteller":"Storyteller | ST"}.get(item, item) for item in Extra],
                  "Loric": [ {"Storm Catcher":"Storm Catcher | storm caught"}.get(item, item) for item in Loric]
