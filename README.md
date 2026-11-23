@@ -1,4 +1,4 @@
-**[A guide to the Blood on the Clocktower](https://cfailde.github.io/BotC-guide/BotC%20Guide.html)**
+# [A guide to the Blood on the Clocktower](https://cfailde.github.io/BotC-guide/BotC%20Guide.html)
 
 Pulls all the clarifications, comments, consensus, descriptions, advice and guidance
 from:
@@ -20,3 +20,8 @@ but answering
 - [How does the Alchemist Evil Twin work in a Vortox game?](https://cfailde.github.io/BotC-guide/BotC%20Guide.html?keywords=Alchemist%2CEvil%20Twin%2CVortox)
 - [What happens when the Snake Charmer picks the Recluse?](https://cfailde.github.io/BotC-guide/BotC%20Guide.html?keywords=Recluse%2CSnake%20Charmer%20%7C%20snake%20charmed)
 - [Who wins when the Pukka is executed while poisoning the Heretic?](https://cfailde.github.io/BotC-guide/BotC%20Guide.html?keywords=Heretic%2CPukka)
+
+while best described as
+- :white_check_mark: fan made
+- :x: official
+- :white_check_mark: containing errors
